@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Florence Nicole Abesamis — Web & Design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=Work+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green-deep:#16302A;
+    --green-mid:#1F4439;
+    --cream:#F6F1E7;
+    --terracotta:#C1492E;
+    --gold:#D6A24A;
+    --ink:#15140F;
+    --line: rgba(246,241,231,0.16);
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+
+  html{scroll-behavior:smooth;}
+
+  body{
+    background:var(--green-deep);
+    color:var(--cream);
+    font-family:'Work Sans', sans-serif;
+    font-weight:400;
+    overflow-x:hidden;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.01ms !important; transition-duration:0.01ms !important;}
+  }
+
+  a{color:inherit; text-decoration:none;}
+
+  ::selection{background:var(--terracotta); color:var(--cream);}
+
+  /* ---------- utility ---------- */
+  .wrap{max-width:1180px; margin:0 auto; padding:0 32px;}
+  .eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+  }
+  .serif{font-family:'Fraunces', serif;}
+
+  /* ---------- header ---------- */
+  header{
+    position:fixed; top:0; left:0; right:0;
+    z-index:50;
+    background:rgba(22,48,42,0.88);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:18px 32px;
+    max-width:1180px; margin:0 auto;
+  }
+  .nav-mark{
+    font-family:'Fraunces', serif;
+    font-size:19px;
+    font-weight:600;
+    letter-spacing:0.01em;
+  }
+  .nav-mark span{color:var(--terracotta);}
+  .nav-links{display:flex; gap:36px; font-size:14px;}
+  .nav-links a{
+    opacity:0.78;
+    transition:opacity .2s ease;
+    position:relative;
+  }
+  .nav-links a:hover, .nav-links a:focus-visible{opacity:1;}
+  .nav-links a:focus-visible{outline:2px solid var(--gold); outline-offset:4px; border-radius:2px;}
+  .nav-cta{
+    border:1px solid var(--gold);
+    padding:9px 18px;
+    border-radius:2px;
+    font-size:13px;
+    letter-spacing:0.02em;
+  }
+  .nav-cta:hover{background:var(--gold); color:var(--ink);}
+  .nav-toggle{display:none;}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;
+    padding:168px 0 110px;
+    overflow:hidden;
+  }
+  .hero::before{
+    content:"";
+    position:absolute;
+    top:-30%; right:-12%;
+    width:620px; height:620px;
+    border-radius:50%;
+    background:radial-gradient(circle at 40% 40%, rgba(214,162,74,0.16), transparent 70%);
+    pointer-events:none;
+  }
+  .hero-grid{
+    display:grid;
+    grid-template-columns:1.15fr 0.85fr;
+    gap:64px;
+    align-items:center;
+    position:relative;
+  }
+  .hero-eyebrow{margin-bottom:22px; display:flex; align-items:center; gap:10px;}
+  .hero-eyebrow .dot{width:7px; height:7px; border-radius:50%; background:var(--terracotta); display:inline-block;}
+  h1.hero-title{
+    font-family:'Fraunces', serif;
+    font-weight:500;
+    font-size:clamp(40px, 5.6vw, 70px);
+    line-height:1.04;
+    letter-spacing:-0.01em;
+  }
+  h1.hero-title em{
+    font-style:italic;
+    font-weight:500;
+    color:var(--gold);
+  }
+  .hero-sub{
+    margin-top:26px;
+    font-size:17px;
+    line-height:1.65;
+    color:rgba(246,241,231,0.78);
+    max-width:480px;
+  }
+  .hero-actions{
+    margin-top:38px;
+    display:flex;
+    gap:16px;
+    flex-wrap:wrap;
+  }
+  .btn-primary{
+    background:var(--terracotta);
+    color:var(--cream);
+    padding:15px 28px;
+    border-radius:2px;
+    font-size:14px;
+    font-weight:500;
+    letter-spacing:0.01em;
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    transition:transform .2s ease, background .2s ease;
+  }
+  .btn-primary:hover{background:#A83C25; transform:translateY(-2px);}
+  .btn-primary:focus-visible{outline:2px solid var(--gold); outline-offset:3px;}
+  .btn-ghost{
+    border:1px solid var(--line);
+    color:var(--cream);
+    padding:15px 26px;
+    border-radius:2px;
+    font-size:14px;
+    transition:border-color .2s ease, background .2s ease;
+  }
+  .btn-ghost:hover{border-color:var(--gold); background:rgba(214,162,74,0.07);}
+  .btn-ghost:focus-visible{outline:2px solid var(--gold); outline-offset:3px;}
+
+  .hero-stats{
+    margin-top:54px;
+    display:flex;
+    gap:40px;
+    border-top:1px solid var(--line);
+    padding-top:24px;
+  }
+  .stat-num{font-family:'Fraunces', serif; font-size:26px; color:var(--gold);}
+  .stat-label{font-size:12.5px; color:rgba(246,241,231,0.6); margin-top:4px; max-width:120px; line-height:1.3;}
+
+  /* portrait card */
+  .hero-photo{
+    position:relative;
+    justify-self:end;
+  }
+  .photo-frame{
+    width:100%;
+    max-width:340px;
+    aspect-ratio:4/5;
+    background:var(--cream);
+    padding:14px 14px 46px;
+    border-radius:2px;
+    box-shadow:0 30px 60px -20px rgba(0,0,0,0.55);
+    transform:rotate(2.2deg);
+    position:relative;
+  }
+  .photo-frame img{
+    width:100%; height:100%;
+    object-fit:cover;
+    display:block;
+    filter:saturate(1.04);
+  }
+  .photo-caption{
+    position:absolute;
+    bottom:14px; left:14px; right:14px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    color:var(--ink);
+    letter-spacing:0.03em;
+    opacity:0.65;
+  }
+  .photo-tag{
+    position:absolute;
+    top:-16px; right:-22px;
+    background:var(--terracotta);
+    color:var(--cream);
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    letter-spacing:0.05em;
+    padding:8px 14px;
+    border-radius:2px;
+    transform:rotate(-4deg);
+    box-shadow:0 10px 20px -8px rgba(0,0,0,0.4);
+  }
+
+  /* ---------- section shell ---------- */
+  section{padding:108px 0;}
+  .section-head{
+    max-width:620px;
+    margin-bottom:60px;
+  }
+  .section-head .eyebrow{margin-bottom:16px;}
+  h2.section-title{
+    font-family:'Fraunces', serif;
+    font-weight:500;
+    font-size:clamp(28px, 3.4vw, 42px);
+    line-height:1.12;
+  }
+  .section-head p{
+    margin-top:16px;
+    color:rgba(246,241,231,0.72);
+    font-size:16px;
+    line-height:1.6;
+  }
+
+  /* ---------- services ---------- */
+  .services{background:var(--green-mid); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
+  .service-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:1px;
+    background:var(--line);
+    border:1px solid var(--line);
+  }
+  .service-card{
+    background:var(--green-mid);
+    padding:38px 32px;
+  }
+  .service-num{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    color:var(--gold);
+    letter-spacing:0.05em;
+  }
+  .service-card h3{
+    font-family:'Fraunces', serif;
+    font-weight:500;
+    font-size:23px;
+    margin-top:18px;
+    margin-bottom:14px;
+  }
+  .service-card p{
+    font-size:14.5px;
+    line-height:1.6;
+    color:rgba(246,241,231,0.7);
+  }
+  .service-tags{
+    margin-top:20px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+  }
+  .service-tags span{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:10.5px;
+    letter-spacing:0.03em;
+    color:var(--cream);
+    border:1px solid var(--line);
+    padding:5px 9px;
+    border-radius:2px;
+    opacity:0.85;
+  }
+
+  /* ---------- work / gallery ---------- */
+  .work-intro{display:flex; justify-content:space-between; align-items:flex-end; gap:24px; flex-wrap:wrap;}
+  .gallery{
+    margin-top:50px;
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:28px 30px;
+  }
+  .card{
+    background:var(--cream);
+    color:var(--ink);
+    border-radius:2px;
+    padding:22px 22px 26px;
+    position:relative;
+    transition:transform .25s ease, box-shadow .25s ease;
+    box-shadow:0 14px 30px -16px rgba(0,0,0,0.5);
+  }
+  .card:nth-child(odd){transform:rotate(-1.1deg);}
+  .card:nth-child(even){transform:rotate(0.9deg);}
+  .card:hover{transform:translateY(-6px) rotate(0deg); box-shadow:0 26px 44px -16px rgba(0,0,0,0.55);}
+  .card-swatch{
+    height:140px;
+    border-radius:1px;
+    margin-bottom:18px;
+    position:relative;
+    overflow:hidden;
+    display:flex;
+    align-items:flex-end;
+    padding:14px;
+  }
+  .card-swatch::before{
+    content:"";
+    position:absolute; inset:0;
+    background-image:
+      repeating-linear-gradient(135deg, rgba(255,255,255,0.06) 0 2px, transparent 2px 14px);
+  }
+  .card-swatch span{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:10.5px;
+    color:rgba(255,255,255,0.85);
+    letter-spacing:0.04em;
+    position:relative;
+    z-index:1;
+  }
+  .swatch-a{background:linear-gradient(135deg, #C1492E, #8A3220);}
+  .swatch-b{background:linear-gradient(135deg, #1F4439, #16302A);}
+  .swatch-c{background:linear-gradient(135deg, #D6A24A, #A87328);}
+  .swatch-d{background:linear-gradient(135deg, #6B4226, #3D2414);}
+  .swatch-e{background:linear-gradient(135deg, #2E5C4E, #16302A);}
+
+  .card h3{
+    font-family:'Fraunces', serif;
+    font-weight:500;
+    font-size:19px;
+    margin-bottom:8px;
+  }
+  .card p{
+    font-size:13.5px;
+    line-height:1.55;
+    color:rgba(21,20,15,0.68);
+    margin-bottom:16px;
+  }
+  .card-meta{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-top:1px solid rgba(21,20,15,0.12);
+    padding-top:14px;
+  }
+  .card-stack{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:10.5px;
+    letter-spacing:0.02em;
+    color:rgba(21,20,15,0.55);
+  }
+  .card-link{
+    font-size:12.5px;
+    font-weight:500;
+    color:var(--terracotta);
+    display:flex;
+    align-items:center;
+    gap:5px;
+  }
+  .card-link:hover{text-decoration:underline;}
+  .card-status{
+    position:absolute;
+    top:-10px; left:18px;
+    background:var(--ink);
+    color:var(--cream);
+    font-family:'IBM Plex Mono', monospace;
+    font-size:9.5px;
+    letter-spacing:0.05em;
+    padding:4px 9px;
+    border-radius:2px;
+  }
+
+  .deck-note{
+    margin-top:46px;
+    border:1px solid var(--line);
+    border-radius:2px;
+    padding:28px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:24px;
+    flex-wrap:wrap;
+  }
+  .deck-note p{font-size:14.5px; color:rgba(246,241,231,0.75); max-width:520px; line-height:1.55;}
+  .deck-note strong{color:var(--cream); font-weight:500;}
+
+  /* ---------- about / process ---------- */
+  .about{background:var(--green-mid); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
+  .about-grid{
+    display:grid;
+    grid-template-columns:0.9fr 1.1fr;
+    gap:64px;
+  }
+  .about-grid .section-head{margin-bottom:0;}
+  .skill-rows .row{
+    display:flex;
+    justify-content:space-between;
+    padding:16px 0;
+    border-bottom:1px solid var(--line);
+    font-size:14.5px;
+  }
+  .skill-rows .row:first-child{border-top:1px solid var(--line);}
+  .skill-rows .row span:first-child{color:var(--cream); font-weight:500;}
+  .skill-rows .row span:last-child{color:rgba(246,241,231,0.6); text-align:right; font-size:13.5px; max-width:280px;}
+
+  /* ---------- contact ---------- */
+  .contact{
+    text-align:center;
+    padding:130px 0 110px;
+  }
+  .contact h2{
+    font-family:'Fraunces', serif;
+    font-weight:500;
+    font-size:clamp(32px, 5vw, 54px);
+    line-height:1.08;
+    max-width:760px;
+    margin:0 auto;
+  }
+  .contact h2 em{font-style:italic; color:var(--gold);}
+  .contact p{
+    margin:22px auto 0;
+    max-width:480px;
+    color:rgba(246,241,231,0.72);
+    font-size:16px;
+    line-height:1.6;
+  }
+  .contact-actions{
+    margin-top:40px;
+    display:flex;
+    justify-content:center;
+    gap:16px;
+    flex-wrap:wrap;
+  }
+  .contact-socials{
+    margin-top:54px;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:13px;
+    flex-wrap:wrap;
+  }
+  .contact-socials a{opacity:0.75; transition:opacity .2s ease, color .2s ease;}
+  .contact-socials a:hover{opacity:1; color:var(--gold);}
+
+  footer{
+    border-top:1px solid var(--line);
+    padding:28px 0;
+  }
+  .footer-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    font-size:12.5px;
+    color:rgba(246,241,231,0.5);
+    flex-wrap:wrap;
+    gap:10px;
+  }
+
+  /* ---------- responsive ---------- */
+  @media (max-width: 880px){
+    .nav-links{display:none;}
+    .hero-grid{grid-template-columns:1fr; gap:50px;}
+    .hero-photo{justify-self:start;}
+    .photo-frame{max-width:280px;}
+    .hero-stats{flex-wrap:wrap; gap:28px;}
+    .service-grid{grid-template-columns:1fr;}
+    .gallery{grid-template-columns:1fr 1fr;}
+    .about-grid{grid-template-columns:1fr;}
+    .deck-note{flex-direction:column; align-items:flex-start;}
+  }
+  @media (max-width: 560px){
+    .wrap{padding:0 20px;}
+    .nav{padding:16px 20px;}
+    .hero{padding:140px 0 80px;}
+    .gallery{grid-template-columns:1fr;}
+    section{padding:80px 0;}
+    .contact{padding:90px 0 80px;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a href="#top" class="nav-mark">Florence<span>.</span></a>
+    <nav class="nav-links">
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="nav-cta">Start a project</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="hero-eyebrow">
+          <span class="dot"></span>
+          <span class="eyebrow">Front-end developer · Quezon City, PH</span>
+        </div>
+        <h1 class="hero-title">I build <em>web pages</em><br>made for one person.</h1>
+        <p class="hero-sub">
+          Custom-coded sites, decks, and content for people who want something that doesn't look like a template — built from scratch with HTML, CSS, and JavaScript, plus presentation design and social content on the side.
+        </p>
+        <div class="hero-actions">
+          <a href="#work" class="btn-primary">See the work →</a>
+          <a href="#contact" class="btn-ghost">Get in touch</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="stat-num">5+</div>
+            <div class="stat-label">custom pages shipped & deployed live</div>
+          </div>
+          <div>
+            <div class="stat-num">2+ yrs</div>
+            <div class="stat-label">content & community work for a 50+ person org</div>
+          </div>
+          <div>
+            <div class="stat-num">100%</div>
+            <div class="stat-label">hand-coded, no drag-and-drop builders</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <div class="photo-frame">
+          <img src="images/florence.jpg" alt="Florence Nicole Abesamis smiling outdoors in front of green hills">
+          <div class="photo-caption">Florence — dev &amp; designer</div>
+        </div>
+        <div class="photo-tag">open for work</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">What I do</div>
+        <h2 class="section-title">Three skills, one focus: make it feel made for you.</h2>
+        <p>Most of my work starts the same way — someone wants to give a page, a deck, or a feed that feels personal instead of generic. Here's how I get it there.</p>
+      </div>
+    </div>
+    <div class="wrap" style="padding:0;">
+      <div class="service-grid">
+        <div class="service-card">
+          <div class="service-num">01</div>
+          <h3>Custom landing pages</h3>
+          <p>Hand-built single-page sites — birthday pages, tribute pages, personal sites, small business pages — coded from a blank file, not a theme. Deployed live and ready to share.</p>
+          <div class="service-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Vercel</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-num">02</div>
+          <h3>Presentation design</h3>
+          <p>Decks for events, programs, and services that need to hold a room's attention — clear hierarchy, consistent type, and slides built to be read at a glance.</p>
+          <div class="service-tags">
+            <span>PowerPoint</span><span>Visual hierarchy</span><span>Brand consistency</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-num">03</div>
+          <h3>Social & content</h3>
+          <p>Planning, captions, and graphics for organizations that need a steady, on-brand presence — built from two years of running socials for a 50+ person community.</p>
+          <div class="service-tags">
+            <span>Content calendars</span><span>Captioning</span><span>Graphics</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work">
+    <div class="wrap">
+      <div class="work-intro">
+        <div class="section-head" style="margin-bottom:0;">
+          <div class="eyebrow">Selected work</div>
+          <h2 class="section-title">Pages built for a name, not a niche.</h2>
+          <p>Each one started as a request for someone specific — a person, an event, a group — and was coded and deployed from scratch.</p>
+        </div>
+      </div>
+
+      <div class="gallery">
+
+        <div class="card">
+          <span class="card-status">live</span>
+          <div class="card-swatch swatch-a"><span>john-bcc.vercel.app</span></div>
+          <h3>John BCC</h3>
+          <p>A personal tribute-style landing page with a full custom photo gallery, built and deployed end to end.</p>
+          <div class="card-meta">
+            <span class="card-stack">HTML · CSS · JS</span>
+            <a href="https://github.com/nickss-123/John-bcc" class="card-link" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="card-status">live</span>
+          <div class="card-swatch swatch-b"><span>j-abesamis.vercel.app</span></div>
+          <h3>J. Abesamis</h3>
+          <p>A clean personal landing page focused on simple navigation and a custom image section, shipped to production.</p>
+          <div class="card-meta">
+            <span class="card-stack">JS · HTML · CSS</span>
+            <a href="https://github.com/nickss-123/J-abesamis" class="card-link" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="card-status">repo</span>
+          <div class="card-swatch swatch-c"><span>Clarisse</span></div>
+          <h3>Clarisse</h3>
+          <p>A custom-named personal page in the same hand-coded style — built to feel one-of-one for its recipient.</p>
+          <div class="card-meta">
+            <span class="card-stack">HTML · CSS</span>
+            <a href="https://github.com/nickss-123/Clarisse" class="card-link" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="card-status">repo</span>
+          <div class="card-swatch swatch-d"><span>ajf</span></div>
+          <h3>AJF</h3>
+          <p>Another personalized page project, continuing the same workflow: structure, style, then ship.</p>
+          <div class="card-meta">
+            <span class="card-stack">HTML · CSS</span>
+            <a href="https://github.com/nickss-123/ajf" class="card-link" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="card-status">repo</span>
+          <div class="card-swatch swatch-e"><span>pretty-j</span></div>
+          <h3>Pretty J</h3>
+          <p>A lighter, decorative take on the personal-page format — same custom build approach, different mood.</p>
+          <div class="card-meta">
+            <span class="card-stack">HTML · CSS</span>
+            <a href="https://github.com/nickss-123/pretty-j" class="card-link" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="card-status">all repos</span>
+          <div class="card-swatch swatch-b"><span>github.com/nickss-123</span></div>
+          <h3>Full GitHub</h3>
+          <p>More builds, experiments, and in-progress projects — including forked work used for learning.</p>
+          <div class="card-meta">
+            <span class="card-stack">9 repositories</span>
+            <a href="https://github.com/nickss-123" class="card-link" target="_blank" rel="noopener">Visit ↗</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="deck-note">
+        <p><strong>Also available on request:</strong> presentation decks and social content samples aren't hosted on GitHub — message me and I'll send over a deck or content calendar sample directly.</p>
+        <a href="#contact" class="btn-ghost">Request samples</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div class="section-head">
+        <div class="eyebrow">About</div>
+        <h2 class="section-title">Computer science student, self-taught builder.</h2>
+        <p>Currently finishing a BS in Computer Science, with an ICT / Computer Systems Servicing background from senior high. Every project on this page was built outside of coursework — for a church organization, for friends, or just to learn by shipping something real.</p>
+      </div>
+      <div class="skill-rows">
+        <div class="row"><span>Front-end development</span><span>HTML, CSS, JavaScript — built and deployed from scratch</span></div>
+        <div class="row"><span>Social media management</span><span>2+ years running content strategy for a church organization</span></div>
+        <div class="row"><span>Presentation design</span><span>Event & program decks built for clarity under time pressure</span></div>
+        <div class="row"><span>Leadership & outreach</span><span>Coordinated volunteers and community outreach initiatives</span></div>
+        <div class="row"><span>Currently learning</span><span>Copywriting fundamentals — AIDA, PAS, and client-facing writing</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="eyebrow" style="margin-bottom:20px;">Let's work together</div>
+      <h2>Got a page, deck, or<br><em>feed</em> that needs a hand?</h2>
+      <p>I'm currently taking on new freelance projects — landing pages, presentation decks, and social content. Reach out and tell me what you're building.</p>
+      <div class="contact-actions">
+        <a href="mailto:nabesamis0@gmail.com" class="btn-primary">Email me →</a>
+        <a href="tel:+639453747612" class="btn-ghost">Call / text</a>
+      </div>
+      <div class="contact-socials">
+        <a href="https://github.com/nickss-123" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.facebook.com/florencenicoleabesamis07152006" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/florescencen" target="_blank" rel="noopener">Instagram</a>
+        <a href="mailto:nabesamis0@gmail.com">nabesamis0@gmail.com</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-row">
+    <span>© 2026 Florence Nicole Abesamis</span>
+    <span>Quezon City, Philippines</span>
+  </div>
+</footer>
+
+</body>
+</html>
