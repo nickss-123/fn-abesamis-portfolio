@@ -2,657 +2,289 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Florence Nicole Abesamis — Web & Design</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=Work+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Florence Nicole Abesamis: Front-end developer and designer</title>
+<meta name="description" content="Florence Nicole Abesamis is a front-end developer in Quezon City who hand-codes invitations, birthday pages and tributes.">
+<meta property="og:title" content="Florence Nicole Abesamis: Front-end developer and designer">
+<meta property="og:image" content="https://fn-abesamis-portfolio.vercel.app/images/florence.jpg">
+<link rel="canonical" href="https://fn-abesamis-portfolio.vercel.app/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230d0d0d'/%3E%3Ctext x='32' y='47' font-family='Arial' font-weight='900' font-size='44' text-anchor='middle' fill='%23fff'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800;900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --green-deep:#16302A;
-    --green-mid:#1F4439;
-    --cream:#F6F1E7;
-    --terracotta:#C1492E;
-    --gold:#D6A24A;
-    --ink:#15140F;
-    --line: rgba(246,241,231,0.16);
-  }
-
-  *{margin:0;padding:0;box-sizing:border-box;}
-
-  html{scroll-behavior:smooth;}
-
-  body{
-    background:var(--green-deep);
-    color:var(--cream);
-    font-family:'Work Sans', sans-serif;
-    font-weight:400;
-    overflow-x:hidden;
-  }
-
-  @media (prefers-reduced-motion: reduce){
-    *{animation-duration:0.01ms !important; transition-duration:0.01ms !important;}
-  }
-
-  a{color:inherit; text-decoration:none;}
-
-  ::selection{background:var(--terracotta); color:var(--cream);}
-
-  /* ---------- utility ---------- */
-  .wrap{max-width:1180px; margin:0 auto; padding:0 32px;}
-  .eyebrow{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12px;
-    letter-spacing:0.14em;
-    text-transform:uppercase;
-    color:var(--gold);
-  }
-  .serif{font-family:'Fraunces', serif;}
-
-  /* ---------- header ---------- */
-  header{
-    position:fixed; top:0; left:0; right:0;
-    z-index:50;
-    background:rgba(22,48,42,0.88);
-    backdrop-filter:blur(10px);
-    border-bottom:1px solid var(--line);
-  }
-  .nav{
-    display:flex; align-items:center; justify-content:space-between;
-    padding:18px 32px;
-    max-width:1180px; margin:0 auto;
-  }
-  .nav-mark{
-    font-family:'Fraunces', serif;
-    font-size:19px;
-    font-weight:600;
-    letter-spacing:0.01em;
-  }
-  .nav-mark span{color:var(--terracotta);}
-  .nav-links{display:flex; gap:36px; font-size:14px;}
-  .nav-links a{
-    opacity:0.78;
-    transition:opacity .2s ease;
-    position:relative;
-  }
-  .nav-links a:hover, .nav-links a:focus-visible{opacity:1;}
-  .nav-links a:focus-visible{outline:2px solid var(--gold); outline-offset:4px; border-radius:2px;}
-  .nav-cta{
-    border:1px solid var(--gold);
-    padding:9px 18px;
-    border-radius:2px;
-    font-size:13px;
-    letter-spacing:0.02em;
-  }
-  .nav-cta:hover{background:var(--gold); color:var(--ink);}
-  .nav-toggle{display:none;}
-
-  /* ---------- hero ---------- */
-  .hero{
-    position:relative;
-    padding:168px 0 110px;
-    overflow:hidden;
-  }
-  .hero::before{
-    content:"";
-    position:absolute;
-    top:-30%; right:-12%;
-    width:620px; height:620px;
-    border-radius:50%;
-    background:radial-gradient(circle at 40% 40%, rgba(214,162,74,0.16), transparent 70%);
-    pointer-events:none;
-  }
-  .hero-grid{
-    display:grid;
-    grid-template-columns:1.15fr 0.85fr;
-    gap:64px;
-    align-items:center;
-    position:relative;
-  }
-  .hero-eyebrow{margin-bottom:22px; display:flex; align-items:center; gap:10px;}
-  .hero-eyebrow .dot{width:7px; height:7px; border-radius:50%; background:var(--terracotta); display:inline-block;}
-  h1.hero-title{
-    font-family:'Fraunces', serif;
-    font-weight:500;
-    font-size:clamp(40px, 5.6vw, 70px);
-    line-height:1.04;
-    letter-spacing:-0.01em;
-  }
-  h1.hero-title em{
-    font-style:italic;
-    font-weight:500;
-    color:var(--gold);
-  }
-  .hero-sub{
-    margin-top:26px;
-    font-size:17px;
-    line-height:1.65;
-    color:rgba(246,241,231,0.78);
-    max-width:480px;
-  }
-  .hero-actions{
-    margin-top:38px;
-    display:flex;
-    gap:16px;
-    flex-wrap:wrap;
-  }
-  .btn-primary{
-    background:var(--terracotta);
-    color:var(--cream);
-    padding:15px 28px;
-    border-radius:2px;
-    font-size:14px;
-    font-weight:500;
-    letter-spacing:0.01em;
-    display:inline-flex;
-    align-items:center;
-    gap:8px;
-    transition:transform .2s ease, background .2s ease;
-  }
-  .btn-primary:hover{background:#A83C25; transform:translateY(-2px);}
-  .btn-primary:focus-visible{outline:2px solid var(--gold); outline-offset:3px;}
-  .btn-ghost{
-    border:1px solid var(--line);
-    color:var(--cream);
-    padding:15px 26px;
-    border-radius:2px;
-    font-size:14px;
-    transition:border-color .2s ease, background .2s ease;
-  }
-  .btn-ghost:hover{border-color:var(--gold); background:rgba(214,162,74,0.07);}
-  .btn-ghost:focus-visible{outline:2px solid var(--gold); outline-offset:3px;}
-
-  .hero-stats{
-    margin-top:54px;
-    display:flex;
-    gap:40px;
-    border-top:1px solid var(--line);
-    padding-top:24px;
-  }
-  .stat-num{font-family:'Fraunces', serif; font-size:26px; color:var(--gold);}
-  .stat-label{font-size:12.5px; color:rgba(246,241,231,0.6); margin-top:4px; max-width:120px; line-height:1.3;}
-
-  /* portrait card */
-  .hero-photo{
-    position:relative;
-    justify-self:end;
-  }
-  .photo-frame{
-    width:100%;
-    max-width:340px;
-    aspect-ratio:4/5;
-    background:var(--cream);
-    padding:14px 14px 46px;
-    border-radius:2px;
-    box-shadow:0 30px 60px -20px rgba(0,0,0,0.55);
-    transform:rotate(2.2deg);
-    position:relative;
-  }
-  .photo-frame img{
-    width:100%; height:100%;
-    object-fit:cover;
-    display:block;
-    filter:saturate(1.04);
-  }
-  .photo-caption{
-    position:absolute;
-    bottom:14px; left:14px; right:14px;
-    font-family:'IBM Plex Mono', monospace;
-    font-size:11px;
-    color:var(--ink);
-    letter-spacing:0.03em;
-    opacity:0.65;
-  }
-  .photo-tag{
-    position:absolute;
-    top:-16px; right:-22px;
-    background:var(--terracotta);
-    color:var(--cream);
-    font-family:'IBM Plex Mono', monospace;
-    font-size:11px;
-    letter-spacing:0.05em;
-    padding:8px 14px;
-    border-radius:2px;
-    transform:rotate(-4deg);
-    box-shadow:0 10px 20px -8px rgba(0,0,0,0.4);
-  }
-
-  /* ---------- section shell ---------- */
-  section{padding:108px 0;}
-  .section-head{
-    max-width:620px;
-    margin-bottom:60px;
-  }
-  .section-head .eyebrow{margin-bottom:16px;}
-  h2.section-title{
-    font-family:'Fraunces', serif;
-    font-weight:500;
-    font-size:clamp(28px, 3.4vw, 42px);
-    line-height:1.12;
-  }
-  .section-head p{
-    margin-top:16px;
-    color:rgba(246,241,231,0.72);
-    font-size:16px;
-    line-height:1.6;
-  }
-
-  /* ---------- services ---------- */
-  .services{background:var(--green-mid); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
-  .service-grid{
-    display:grid;
-    grid-template-columns:repeat(3, 1fr);
-    gap:1px;
-    background:var(--line);
-    border:1px solid var(--line);
-  }
-  .service-card{
-    background:var(--green-mid);
-    padding:38px 32px;
-  }
-  .service-num{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12px;
-    color:var(--gold);
-    letter-spacing:0.05em;
-  }
-  .service-card h3{
-    font-family:'Fraunces', serif;
-    font-weight:500;
-    font-size:23px;
-    margin-top:18px;
-    margin-bottom:14px;
-  }
-  .service-card p{
-    font-size:14.5px;
-    line-height:1.6;
-    color:rgba(246,241,231,0.7);
-  }
-  .service-tags{
-    margin-top:20px;
-    display:flex;
-    flex-wrap:wrap;
-    gap:8px;
-  }
-  .service-tags span{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:10.5px;
-    letter-spacing:0.03em;
-    color:var(--cream);
-    border:1px solid var(--line);
-    padding:5px 9px;
-    border-radius:2px;
-    opacity:0.85;
-  }
-
-  /* ---------- work / gallery ---------- */
-  .work-intro{display:flex; justify-content:space-between; align-items:flex-end; gap:24px; flex-wrap:wrap;}
-  .gallery{
-    margin-top:50px;
-    display:grid;
-    grid-template-columns:repeat(3, 1fr);
-    gap:28px 30px;
-  }
-  .card{
-    background:var(--cream);
-    color:var(--ink);
-    border-radius:2px;
-    padding:22px 22px 26px;
-    position:relative;
-    transition:transform .25s ease, box-shadow .25s ease;
-    box-shadow:0 14px 30px -16px rgba(0,0,0,0.5);
-  }
-  .card:nth-child(odd){transform:rotate(-1.1deg);}
-  .card:nth-child(even){transform:rotate(0.9deg);}
-  .card:hover{transform:translateY(-6px) rotate(0deg); box-shadow:0 26px 44px -16px rgba(0,0,0,0.55);}
-  .card-swatch{
-    height:140px;
-    border-radius:1px;
-    margin-bottom:18px;
-    position:relative;
-    overflow:hidden;
-    display:flex;
-    align-items:flex-end;
-    padding:14px;
-  }
-  .card-swatch::before{
-    content:"";
-    position:absolute; inset:0;
-    background-image:
-      repeating-linear-gradient(135deg, rgba(255,255,255,0.06) 0 2px, transparent 2px 14px);
-  }
-  .card-swatch span{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:10.5px;
-    color:rgba(255,255,255,0.85);
-    letter-spacing:0.04em;
-    position:relative;
-    z-index:1;
-  }
-  .swatch-a{background:linear-gradient(135deg, #C1492E, #8A3220);}
-  .swatch-b{background:linear-gradient(135deg, #1F4439, #16302A);}
-  .swatch-c{background:linear-gradient(135deg, #D6A24A, #A87328);}
-  .swatch-d{background:linear-gradient(135deg, #6B4226, #3D2414);}
-  .swatch-e{background:linear-gradient(135deg, #2E5C4E, #16302A);}
-
-  .card h3{
-    font-family:'Fraunces', serif;
-    font-weight:500;
-    font-size:19px;
-    margin-bottom:8px;
-  }
-  .card p{
-    font-size:13.5px;
-    line-height:1.55;
-    color:rgba(21,20,15,0.68);
-    margin-bottom:16px;
-  }
-  .card-meta{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    border-top:1px solid rgba(21,20,15,0.12);
-    padding-top:14px;
-  }
-  .card-stack{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:10.5px;
-    letter-spacing:0.02em;
-    color:rgba(21,20,15,0.55);
-  }
-  .card-link{
-    font-size:12.5px;
-    font-weight:500;
-    color:var(--terracotta);
-    display:flex;
-    align-items:center;
-    gap:5px;
-  }
-  .card-link:hover{text-decoration:underline;}
-  .card-status{
-    position:absolute;
-    top:-10px; left:18px;
-    background:var(--ink);
-    color:var(--cream);
-    font-family:'IBM Plex Mono', monospace;
-    font-size:9.5px;
-    letter-spacing:0.05em;
-    padding:4px 9px;
-    border-radius:2px;
-  }
-
-  .deck-note{
-    margin-top:46px;
-    border:1px solid var(--line);
-    border-radius:2px;
-    padding:28px 30px;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    gap:24px;
-    flex-wrap:wrap;
-  }
-  .deck-note p{font-size:14.5px; color:rgba(246,241,231,0.75); max-width:520px; line-height:1.55;}
-  .deck-note strong{color:var(--cream); font-weight:500;}
-
-  /* ---------- about / process ---------- */
-  .about{background:var(--green-mid); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
-  .about-grid{
-    display:grid;
-    grid-template-columns:0.9fr 1.1fr;
-    gap:64px;
-  }
-  .about-grid .section-head{margin-bottom:0;}
-  .skill-rows .row{
-    display:flex;
-    justify-content:space-between;
-    padding:16px 0;
-    border-bottom:1px solid var(--line);
-    font-size:14.5px;
-  }
-  .skill-rows .row:first-child{border-top:1px solid var(--line);}
-  .skill-rows .row span:first-child{color:var(--cream); font-weight:500;}
-  .skill-rows .row span:last-child{color:rgba(246,241,231,0.6); text-align:right; font-size:13.5px; max-width:280px;}
-
-  /* ---------- contact ---------- */
-  .contact{
-    text-align:center;
-    padding:130px 0 110px;
-  }
-  .contact h2{
-    font-family:'Fraunces', serif;
-    font-weight:500;
-    font-size:clamp(32px, 5vw, 54px);
-    line-height:1.08;
-    max-width:760px;
-    margin:0 auto;
-  }
-  .contact h2 em{font-style:italic; color:var(--gold);}
-  .contact p{
-    margin:22px auto 0;
-    max-width:480px;
-    color:rgba(246,241,231,0.72);
-    font-size:16px;
-    line-height:1.6;
-  }
-  .contact-actions{
-    margin-top:40px;
-    display:flex;
-    justify-content:center;
-    gap:16px;
-    flex-wrap:wrap;
-  }
-  .contact-socials{
-    margin-top:54px;
-    display:flex;
-    justify-content:center;
-    gap:30px;
-    font-family:'IBM Plex Mono', monospace;
-    font-size:13px;
-    flex-wrap:wrap;
-  }
-  .contact-socials a{opacity:0.75; transition:opacity .2s ease, color .2s ease;}
-  .contact-socials a:hover{opacity:1; color:var(--gold);}
-
-  footer{
-    border-top:1px solid var(--line);
-    padding:28px 0;
-  }
-  .footer-row{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    font-size:12.5px;
-    color:rgba(246,241,231,0.5);
-    flex-wrap:wrap;
-    gap:10px;
-  }
-
-  /* ---------- responsive ---------- */
-  @media (max-width: 880px){
-    .nav-links{display:none;}
-    .hero-grid{grid-template-columns:1fr; gap:50px;}
-    .hero-photo{justify-self:start;}
-    .photo-frame{max-width:280px;}
-    .hero-stats{flex-wrap:wrap; gap:28px;}
-    .service-grid{grid-template-columns:1fr;}
-    .gallery{grid-template-columns:1fr 1fr;}
-    .about-grid{grid-template-columns:1fr;}
-    .deck-note{flex-direction:column; align-items:flex-start;}
-  }
-  @media (max-width: 560px){
-    .wrap{padding:0 20px;}
-    .nav{padding:16px 20px;}
-    .hero{padding:140px 0 80px;}
-    .gallery{grid-template-columns:1fr;}
-    section{padding:80px 0;}
-    .contact{padding:90px 0 80px;}
-  }
+:root{--paper:#fff;--ink:#0d0d0d;--mute:#5c5c5c;--hair:#d8d8d4;--sig:#d92b1a;--g:clamp(14px,2vw,28px);--m:clamp(16px,3.2vw,48px);--sans:'Archivo','Helvetica Neue',Helvetica,Arial,sans-serif;--serif:'Newsreader',Georgia,serif;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--paper:#0d0d0d;--ink:#f4f4f1;--mute:#a3a3a0;--hair:#2a2a28;--sig:#ff5a45}}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+body:has(dialog[open]){overflow:hidden}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}ul{padding:0;list-style:none}a{color:inherit}img{display:block;max-width:100%}button{font:inherit;color:inherit}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--sig);outline-offset:3px}
+::selection{background:var(--ink);color:var(--paper)}
+.wrap{max-width:1600px;margin:0 auto;padding:0 var(--m)}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g)}
+.col{grid-column:1/-1}
+@media(min-width:901px){.col{grid-column:var(--c,1/-1)}}
+.sec{padding-top:clamp(88px,12vw,200px)}
+.rule{border-top:2px solid var(--ink)}
+.ul{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:var(--hair);transition:color .15s,text-decoration-color .15s}
+.ul:hover{color:var(--sig);text-decoration-color:currentColor}
+.tb{background:none;border:0;padding:0;cursor:pointer}
+.btn{display:inline-block;background:var(--ink);color:var(--paper);padding:14px 26px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;transition:background .15s}
+.btn:hover{background:var(--sig);color:#fff}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.skip{position:absolute;left:var(--m);top:-60px;background:var(--ink);color:var(--paper);padding:10px 16px;z-index:99}.skip:focus{top:8px}
+/* masthead */
+.mast{position:sticky;top:0;z-index:30;background:var(--paper);border-bottom:2px solid var(--ink)}
+.mast .grid{align-items:center;height:60px}
+.brand{font-weight:800;font-size:15px;letter-spacing:-.01em;text-decoration:none}
+.nav{display:flex;justify-content:flex-end;gap:clamp(14px,2.6vw,36px);font-size:14.5px;font-weight:500}
+.nav a{text-decoration:none;color:var(--mute);border-bottom:2px solid transparent;padding:4px 0}
+.nav a:hover{color:var(--ink)}.nav a[aria-current]{color:var(--ink);border-color:var(--sig)}
+/* hero */
+.hero{padding-top:clamp(28px,5vw,72px)}
+h1{font:900 clamp(54px,12.4vw,224px)/.86 var(--sans);letter-spacing:-.055em}
+h1 span{display:block}
+.hero .grid.b{margin-top:clamp(40px,6vw,96px);align-items:end}
+.meta{font-size:14.5px;color:var(--mute)}.meta b{display:block;color:var(--ink);font-weight:700}
+.meta p+p{margin-top:14px}
+.lede{font:400 clamp(21px,2vw,30px)/1.35 var(--serif)}
+.acts{margin-top:28px;display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.portrait img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:var(--hair)}
+.portrait figcaption{margin-top:10px;font-size:13px;color:var(--mute)}
+@media(prefers-reduced-motion:no-preference){@keyframes up{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}h1 span{animation:up 1s cubic-bezier(.2,.7,.2,1) both}h1 span:nth-child(2){animation-delay:.1s}h1 span:nth-child(3){animation-delay:.2s}}
+/* section heads */
+.head{align-items:end;padding-top:14px;margin-bottom:clamp(40px,6vw,88px)}
+h2{font:800 clamp(40px,7vw,112px)/.92 var(--sans);letter-spacing:-.045em}
+.head p{font:400 19px/1.45 var(--serif);color:var(--mute)}
+/* feature spreads */
+.feat{padding-top:14px;margin-bottom:clamp(64px,9vw,140px)}
+.kick{font-size:14px;color:var(--mute);font-weight:500}
+h3{font:800 clamp(34px,4.2vw,68px)/.95 var(--sans);letter-spacing:-.04em;margin:10px 0 26px}
+.story p{font:400 19px/1.55 var(--serif)}.story p+p{margin-top:1em}
+.dl{margin-top:28px;font-size:14.5px}
+.dl div{display:grid;grid-template-columns:7em 1fr;gap:12px;padding:9px 0;border-top:1px solid var(--hair)}
+.dl dt{font-weight:700}.dl dd{color:var(--mute)}
+.frame{position:relative;aspect-ratio:16/10;overflow:hidden;border:1px solid var(--ink);background:var(--hair)}
+.frame iframe{position:absolute;left:0;top:0;width:1280px;height:800px;border:0;transform-origin:0 0;pointer-events:none;background:#fff}
+.hit{position:absolute;inset:0;border:0;background:none;cursor:zoom-in}
+.fcap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:10px;font-size:13.5px;color:var(--mute)}
+/* index */
+.filters{display:flex;gap:6px 26px;flex-wrap:wrap;margin-bottom:22px}
+.filters button{background:none;border:0;padding:4px 0;cursor:pointer;color:var(--mute);border-bottom:2px solid transparent;font-weight:500}
+.filters button[aria-pressed=true]{color:var(--ink);border-color:var(--sig)}.filters i{font-style:normal;font-size:12.5px;margin-left:5px}
+#idx{border-top:2px solid var(--ink)}#idx li{border-bottom:1px solid var(--hair)}
+.row{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g);align-items:baseline;padding:20px 0;text-decoration:none;transition:opacity .2s,padding .25s,color .2s}
+.row .rt{grid-column:1/7;font:700 clamp(26px,3.4vw,52px)/1.02 var(--sans);letter-spacing:-.035em}
+.row .ry{grid-column:7/9;font-size:14.5px;font-weight:500}
+.row .rd{grid-column:9/13;font-size:14px;color:var(--mute)}
+#idx:hover .row:not(:hover){opacity:.35}
+@media(hover:hover){.row:hover{padding-left:14px;color:var(--sig)}}
+@media(max-width:900px){.row .rt,.row .ry,.row .rd{grid-column:1/-1}.row .ry{margin-top:6px}.row .rd{margin-top:4px}}
+#float{position:fixed;left:0;top:0;width:360px;z-index:40;pointer-events:none;opacity:0;transition:opacity .15s;box-shadow:0 0 0 6px var(--paper)}
+#float.on{opacity:1}
+@media(hover:none){#float{display:none}}
+.note{margin-top:32px;font:400 18px/1.5 var(--serif);color:var(--mute);max-width:36em}
+/* services / about / contact */
+.svc{border-top:2px solid var(--ink);padding-top:14px}
+.svc h3{font-size:clamp(28px,3vw,44px);margin:0 0 16px}
+.svc p{font:400 18px/1.5 var(--serif);color:var(--mute)}.svc .t{margin-top:16px;font:500 14px var(--sans);color:var(--ink)}
+.about .big{font:800 clamp(30px,4.4vw,72px)/1;letter-spacing:-.04em}
+.about .txt{font:400 20px/1.5 var(--serif);color:var(--mute);margin-bottom:28px}
+.mail{display:block;font:900 clamp(26px,7.4vw,128px)/.95 var(--sans);letter-spacing:-.05em;text-decoration:none;word-break:break-word;margin-top:clamp(28px,4vw,56px);transition:color .15s}
+.mail:hover{color:var(--sig)}
+.links{display:flex;gap:12px 32px;flex-wrap:wrap;margin-top:40px}
+footer{margin-top:clamp(88px,12vw,180px);border-top:2px solid var(--ink);padding:16px 0 36px;font-size:13.5px;color:var(--mute)}
+footer .grid{row-gap:6px}
+/* grid overlay */
+#ov{position:fixed;inset:0;pointer-events:none;z-index:80;display:none}#ov.on{display:block}
+#ov .grid{height:100%}#ov i{background:rgba(217,43,26,.09);border-inline:1px solid rgba(217,43,26,.25)}
+/* viewer */
+dialog{width:min(1280px,calc(100vw - 32px));height:min(900px,calc(100dvh - 32px));max-width:none;max-height:none;padding:0;margin:auto;border:2px solid var(--ink);background:var(--paper);color:var(--ink)}
+dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+.vb{display:flex;justify-content:space-between;align-items:center;gap:12px 20px;flex-wrap:wrap;padding:12px 18px;border-bottom:2px solid var(--ink)}
+.vb h3{font-size:28px;margin:0;display:inline}.vb .vt{margin-left:12px;color:var(--mute);font-size:14px}
+.vk{display:flex;gap:6px 20px;flex-wrap:wrap;align-items:center;font-size:14.5px}
+.vk button{background:none;border:0;padding:3px 0;cursor:pointer;color:var(--mute);border-bottom:2px solid transparent}
+.vk button:hover{color:var(--ink)}.vk button[aria-pressed=true]{color:var(--ink);border-color:var(--sig)}
+.vs{background:var(--hair);padding:14px;display:flex;justify-content:center;min-height:0}
+.vd{width:100%;height:100%;background:#fff;border:1px solid var(--ink);transition:width .3s}
+.vs[data-m=phone] .vd{width:min(390px,100%)}
+.vd iframe{width:100%;height:100%;border:0;display:block}
+.ve{margin:auto;color:var(--mute);text-align:center}
+.vn{padding:10px 18px;border-top:1px solid var(--hair);font-size:13px;color:var(--mute)}
+@media(max-width:640px){.vs{padding:0}.vd{border:0}.vn,.vk .seg{display:none}dialog{width:100vw;height:100dvh;border:0}}
 </style>
 </head>
 <body>
-
-<header>
-  <div class="nav">
-    <a href="#top" class="nav-mark">Florence<span>.</span></a>
-    <nav class="nav-links">
-      <a href="#work">Work</a>
-      <a href="#services">Services</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <a href="#contact" class="nav-cta">Start a project</a>
-  </div>
-</header>
+<a class="skip" href="#work">Skip to work</a>
+<header class="mast"><div class="wrap grid">
+  <a class="brand col" style="--c:1/7" href="#top">Florence Nicole Abesamis</a>
+  <nav class="nav col" style="--c:7/13" aria-label="Main"><a href="#work">Work</a><a href="#index">Index</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</div></header>
 
 <main id="top">
+<section class="hero"><div class="wrap">
+  <h1><span>Web pages</span><span>made for</span><span>one person.</span></h1>
+  <div class="grid b">
+    <div class="col meta" style="--c:1/4"><p><b>Florence Nicole Abesamis</b>Front-end developer<br>Quezon City, Philippines</p><p><b>Status</b>Available for freelance projects</p></div>
+    <div class="col" style="--c:4/8"><p class="lede">I hand-code invitations, birthday pages and tributes from a blank file, then publish them live. Each one is written for a single person or a single day.</p>
+      <div class="acts"><a class="btn" href="#work">Read the case studies</a><a class="ul" href="#contact">Get in touch</a></div></div>
+    <figure class="col portrait" style="--c:8/13"><img src="images/florence.jpg" width="960" height="1280" alt="Florence smiling outdoors in front of green hills" fetchpriority="high"><figcaption>Florence, front-end developer and designer</figcaption></figure>
+  </div>
+</div></section>
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <div class="hero-eyebrow">
-          <span class="dot"></span>
-          <span class="eyebrow">Front-end developer · Quezon City, PH</span>
-        </div>
-        <h1 class="hero-title">I build <em>web pages</em><br>made for one person.</h1>
-        <p class="hero-sub">
-          Custom-coded sites, decks, and content for people who want something that doesn't look like a template — built from scratch with HTML, CSS, and JavaScript, plus presentation design and social content on the side.
-        </p>
-        <div class="hero-actions">
-          <a href="#work" class="btn-primary">See the work →</a>
-          <a href="#contact" class="btn-ghost">Get in touch</a>
-        </div>
-        <div class="hero-stats">
-          <div>
-            <div class="stat-num">5+</div>
-            <div class="stat-label">custom pages shipped & deployed live</div>
-          </div>
-          <div>
-            <div class="stat-num">2+ yrs</div>
-            <div class="stat-label">content & community work for a 50+ person org</div>
-          </div>
-          <div>
-            <div class="stat-num">100%</div>
-            <div class="stat-label">hand-coded, no drag-and-drop builders</div>
-          </div>
-        </div>
-      </div>
-      <div class="hero-photo">
-        <div class="photo-frame">
-          <img src="images/florence.jpg" alt="Florence Nicole Abesamis smiling outdoors in front of green hills">
-          <div class="photo-caption">Florence — dev &amp; designer</div>
-        </div>
-        <div class="photo-tag">open for work</div>
-      </div>
-    </div>
-  </section>
+<section class="sec" id="work"><div class="wrap">
+  <div class="grid head rule"><h2 class="col" style="--c:1/8">Case studies</h2><p class="col" style="--c:9/13">Three pages, told the way they were built: the brief, the pieces and what guests actually do on them.</p></div>
 
-  <!-- SERVICES -->
-  <section class="services" id="services">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="eyebrow">What I do</div>
-        <h2 class="section-title">Three skills, one focus: make it feel made for you.</h2>
-        <p>Most of my work starts the same way — someone wants to give a page, a deck, or a feed that feels personal instead of generic. Here's how I get it there.</p>
-      </div>
-    </div>
-    <div class="wrap" style="padding:0;">
-      <div class="service-grid">
-        <div class="service-card">
-          <div class="service-num">01</div>
-          <h3>Custom landing pages</h3>
-          <p>Hand-built single-page sites — birthday pages, tribute pages, personal sites, small business pages — coded from a blank file, not a theme. Deployed live and ready to share.</p>
-          <div class="service-tags">
-            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Vercel</span>
-          </div>
-        </div>
-        <div class="service-card">
-          <div class="service-num">02</div>
-          <h3>Presentation design</h3>
-          <p>Decks for events, programs, and services that need to hold a room's attention — clear hierarchy, consistent type, and slides built to be read at a glance.</p>
-          <div class="service-tags">
-            <span>PowerPoint</span><span>Visual hierarchy</span><span>Brand consistency</span>
-          </div>
-        </div>
-        <div class="service-card">
-          <div class="service-num">03</div>
-          <h3>Social & content</h3>
-          <p>Planning, captions, and graphics for organizations that need a steady, on-brand presence — built from two years of running socials for a 50+ person community.</p>
-          <div class="service-tags">
-            <span>Content calendars</span><span>Captioning</span><span>Graphics</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+  <article class="grid feat rule">
+    <div class="col story" style="--c:1/5"><p class="kick">Wedding invitation</p><h3>Alvin &amp; Joan</h3>
+      <p>A wedding invitation made to be opened, not scrolled past. It starts on a save-the-date with the couple's names and music, then moves through their photos, the bridal entourage, the schedule of the day and a map to the venue.</p>
+      <p>Guests answer on the page itself: whether they're coming, how many, and a note for the couple. Replies are saved to a Supabase database.</p>
+      <dl class="dl"><div><dt>Occasion</dt><dd>Wedding, December 28, 2026, Camarines Sur</dd></div><div><dt>Sections</dt><dd>Moments, entourage, schedule, map, RSVP</dd></div><div><dt>Built with</dt><dd>HTML, CSS, JavaScript, Supabase</dd></div></dl></div>
+    <div class="col" style="--c:5/13"><div class="frame" data-id="alvin-joan"><button class="hit" data-open="alvin-joan" aria-label="Open full-size preview of Alvin and Joan"></button></div>
+      <p class="fcap"><span>alvinmeetsjo1.vercel.app</span><span><button class="tb ul" data-open="alvin-joan">Open full size</button></span></p></div>
+  </article>
 
-  <!-- WORK -->
-  <section id="work">
-    <div class="wrap">
-      <div class="work-intro">
-        <div class="section-head" style="margin-bottom:0;">
-          <div class="eyebrow">Selected work</div>
-          <h2 class="section-title">Pages built for a name, not a niche.</h2>
-          <p>Each one started as a request for someone specific — a person, an event, a group — and was coded and deployed from scratch.</p>
-        </div>
-      </div>
+  <article class="grid feat rule">
+    <div class="col story" style="--c:9/13"><p class="kick">Birthday invitation</p><h3>Tina @ 60</h3>
+      <p>A 60th birthday invitation that begins closed. Guests tap to open it and land on a countdown to August 2, 2026, then the venue with a map link, and a dress code with sample looks for ladies and gentlemen.</p>
+      <p>The program explains the evening's tradition of twelve roses, candles, treasures, shots and blue bills. A gallery closes the page, and a last note points guests who want a similar site back to this portfolio.</p>
+      <dl class="dl"><div><dt>Occasion</dt><dd>60th birthday</dd></div><div><dt>Sections</dt><dd>Cover, countdown, details, attire, gifts, program, gallery</dd></div><div><dt>Built with</dt><dd>HTML, CSS, JavaScript, background music</dd></div></dl></div>
+    <div class="col" style="--c:1/9"><div class="frame" data-id="tina"><button class="hit" data-open="tina" aria-label="Open full-size preview of Tina at 60"></button></div>
+      <p class="fcap"><span>tina-s-day.vercel.app</span><span><button class="tb ul" data-open="tina">Open full size</button></span></p></div>
+  </article>
 
-     
-      </div>
+  <article class="grid feat rule">
+    <div class="col story" style="--c:1/5"><p class="kick">Birthday page</p><h3>Shally's Birthday</h3>
+      <p>A birthday gift that starts locked. A password gate with a hint opens onto a live countdown, a short note about the celebrant and a gallery of 50 photos where every photo reveals a secret message.</p>
+      <p>Wishes from friends and family follow, then a longer letter, with a song playing along.</p>
+      <dl class="dl"><div><dt>Occasion</dt><dd>Birthday, April 13</dd></div><div><dt>Features</dt><dd>Password gate, countdown, photo gallery with hidden messages, wishes, music</dd></div><div><dt>Built with</dt><dd>HTML, CSS, JavaScript</dd></div></dl></div>
+    <div class="col" style="--c:5/13"><div class="frame" data-id="shally"><button class="hit" data-open="shally" aria-label="Open full-size preview of Shally's Birthday"></button></div>
+      <p class="fcap"><span>vaishali-0413.vercel.app</span><span><button class="tb ul" data-open="shally">Open full size</button></span></p></div>
+  </article>
+</div></section>
 
-      <div class="deck-note">
-        <p><strong>Also available on request:</strong> presentation decks and social content samples aren't hosted on GitHub — message me and I'll send over a deck or content calendar sample directly.</p>
-        <a href="#contact" class="btn-ghost">Request samples</a>
-      </div>
-    </div>
-  </section>
+<section class="sec" id="index"><div class="wrap">
+  <div class="grid head rule"><h2 class="col" style="--c:1/8">All projects</h2><p class="col" style="--c:9/13">Ten pages in total. Point at a title to see it, select one to open it full size.</p></div>
+  <div class="filters" role="group" aria-label="Filter projects">
+    <button data-f="all" aria-pressed="true">All<i></i></button><button data-f="invitation" aria-pressed="false">Invitations<i></i></button><button data-f="birthday" aria-pressed="false">Birthday pages<i></i></button><button data-f="personal" aria-pressed="false">Personal pages<i></i></button>
+  </div>
+  <ul id="idx"></ul>
+  <p class="note">Presentation decks and social content samples aren't hosted online. <a class="ul" href="mailto:nabesamis0@gmail.com?subject=Sample%20request">Ask for samples</a> and I'll send them directly. More builds live on <a class="ul" href="https://github.com/nickss-123" target="_blank" rel="noopener">GitHub</a>.</p>
+</div></section>
 
-  <!-- ABOUT -->
-  <section class="about" id="about">
-    <div class="wrap about-grid">
-      <div class="section-head">
-        <div class="eyebrow">About</div>
-        <h2 class="section-title">Computer science student, self-taught builder.</h2>
-        <p>Currently finishing a BS in Computer Science, with an ICT / Computer Systems Servicing background from senior high. Every project on this page was built outside of coursework — for a church organization, for friends, or just to learn by shipping something real.</p>
-      </div>
-      <div class="skill-rows">
-        <div class="row"><span>Front-end development</span><span>HTML, CSS, JavaScript — built and deployed from scratch</span></div>
-        <div class="row"><span>Social media management</span><span>2+ years running content strategy for a church organization</span></div>
-        <div class="row"><span>Presentation design</span><span>Event & program decks built for clarity under time pressure</span></div>
-        <div class="row"><span>Leadership & outreach</span><span>Coordinated volunteers and community outreach initiatives</span></div>
-        <div class="row"><span>Currently learning</span><span>Copywriting fundamentals — AIDA, PAS, and client-facing writing</span></div>
-      </div>
-    </div>
-  </section>
+<section class="sec" id="services"><div class="wrap">
+  <div class="grid head rule"><h2 class="col" style="--c:1/8">What I do</h2></div>
+  <div class="grid" style="row-gap:40px">
+    <div class="col svc" style="--c:1/5"><h3>Custom web pages</h3><p>Single-page sites for birthdays, weddings, tributes and small businesses. Coded from a blank file, deployed live and ready to share.</p><p class="t">HTML, CSS, JavaScript, Vercel</p></div>
+    <div class="col svc" style="--c:5/9"><h3>Presentation design</h3><p>Decks for events, programs and services that need to hold a room: clear hierarchy, consistent type, slides that read at a glance.</p><p class="t">PowerPoint</p></div>
+    <div class="col svc" style="--c:9/13"><h3>Social and content</h3><p>Planning, captions and graphics for organizations that need a steady, on-brand presence, drawn from two years of running socials for a 50+ person community.</p><p class="t">Content calendars, captions, graphics</p></div>
+  </div>
+</div></section>
 
-  <!-- CONTACT -->
-  <section class="contact" id="contact">
-    <div class="wrap">
-      <div class="eyebrow" style="margin-bottom:20px;">Let's work together</div>
-      <h2>Got a page, deck, or<br><em>feed</em> that needs a hand?</h2>
-      <p>I'm currently taking on new freelance projects — landing pages, presentation decks, and social content. Reach out and tell me what you're building.</p>
-      <div class="contact-actions">
-        <a href="mailto:nabesamis0@gmail.com" class="btn-primary">Email me →</a>
-        <a href="tel:+639453747612" class="btn-ghost">Call / text</a>
-      </div>
-      <div class="contact-socials">
-        <a href="https://github.com/nickss-123" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.facebook.com/florencenicoleabesamis07152006" target="_blank" rel="noopener">Facebook</a>
-        <a href="https://www.instagram.com/florescencen" target="_blank" rel="noopener">Instagram</a>
-        <a href="mailto:nabesamis0@gmail.com">nabesamis0@gmail.com</a>
-      </div>
-    </div>
-  </section>
+<section class="sec about" id="about"><div class="wrap">
+  <div class="grid head rule"><h2 class="col" style="--c:1/8">About</h2></div>
+  <div class="grid">
+    <p class="col big" style="--c:1/8">Computer science student and self-taught builder.</p>
+    <div class="col" style="--c:9/13"><p class="txt">I'm finishing a BS in Computer Science, with an ICT and Computer Systems Servicing background from senior high. Every project here was built outside of coursework, for a church organization, for friends, or to learn by shipping something real.</p>
+      <dl class="dl"><div><dt>Front-end</dt><dd>HTML, CSS and JavaScript, built and deployed from scratch</dd></div><div><dt>Social media</dt><dd>2+ years running content strategy for a church organization</dd></div><div><dt>Presentations</dt><dd>Event and program decks built for clarity under time pressure</dd></div><div><dt>Leadership</dt><dd>Coordinated volunteers and community outreach</dd></div><div><dt>Learning</dt><dd>Copywriting: AIDA, PAS and client-facing writing</dd></div></dl></div>
+  </div>
+</div></section>
 
+<section class="sec" id="contact"><div class="wrap">
+  <div class="grid head rule"><h2 class="col" style="--c:1/8">Have a page, deck or feed in mind?</h2><p class="col" style="--c:9/13">I'm taking on new freelance projects. Tell me what you're building and who it's for.</p></div>
+  <a class="mail" href="mailto:nabesamis0@gmail.com">nabesamis0@gmail.com</a>
+  <div class="acts"><button class="btn" id="cp">Copy email</button><a class="ul" href="tel:+639453747612">Call or text</a><span class="sr" role="status" id="cps"></span></div>
+  <div class="links"><a class="ul" href="https://github.com/nickss-123" target="_blank" rel="noopener">GitHub</a><a class="ul" href="https://www.facebook.com/florencenicoleabesamis07152006" target="_blank" rel="noopener">Facebook</a><a class="ul" href="https://www.instagram.com/florescencen" target="_blank" rel="noopener">Instagram</a></div>
+</div></section>
 </main>
 
-<footer>
-  <div class="wrap footer-row">
-    <span>© 2026 Florence Nicole Abesamis</span>
-    <span>Quezon City, Philippines</span>
-  </div>
-</footer>
+<footer><div class="wrap grid">
+  <span class="col" style="--c:1/5">&copy; 2026 Florence Nicole Abesamis</span>
+  <span class="col" style="--c:5/9">Set in Archivo and Newsreader</span>
+  <span class="col" style="--c:9/13"><button class="tb ul" id="gb" aria-pressed="false">Show grid (G)</button></span>
+</div></footer>
 
+<div id="ov" aria-hidden="true"><div class="wrap" style="height:100%"><div class="grid"></div></div></div>
+<div id="float" aria-hidden="true"><div class="frame"></div></div>
+
+<dialog id="v" aria-labelledby="vt">
+  <div class="vb"><div><h3 id="vt"></h3><span class="vt" id="vy"></span></div>
+    <div class="vk"><span class="seg"><button data-m="desktop" aria-pressed="true">Desktop</button> <button data-m="phone" aria-pressed="false">Phone</button></span>
+      <a class="ul" id="vl" href="#" target="_blank" rel="noopener">Visit live site</a><a class="ul" id="vc" href="#" target="_blank" rel="noopener">View code</a>
+      <button id="vp">Previous</button><button id="vn">Next</button><button id="vx">Close</button></div></div>
+  <div class="vs" id="vs" data-m="desktop"><div class="vd" id="vd"><iframe id="vf" title="Full-size project preview" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-forms allow-popups"></iframe></div><p class="ve" id="ve" hidden>No live site for this one. The code is on GitHub.</p></div>
+  <p class="vn">Left and right arrow keys switch projects. Some pages play music or ask for a password, like the live site.</p>
+</dialog>
+
+<script>
+(()=>{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const W=[
+{id:'alvin-joan',t:'Alvin & Joan',ty:'Wedding invitation',c:'invitation',u:'https://alvinmeetsjo1.vercel.app',g:'',d:'Case study. Entourage, schedule, map and RSVP.'},
+{id:'tina',t:'Tina @ 60',ty:'Birthday invitation',c:'invitation',u:'https://tina-s-day.vercel.app',g:'',d:'Case study. Tap to open, countdown, dress code, program.'},
+{id:'shally',t:'Shally’s Birthday',ty:'Birthday page',c:'birthday',u:'https://vaishali-0413.vercel.app/',g:'',d:'Case study. Password gate, countdown, photos with secret messages.'},
+{id:'april-joy',t:'April Joy’s Birthday',ty:'Birthday page',c:'birthday',u:'https://ajf-xi.vercel.app',g:'https://github.com/nickss-123/ajf',d:'Private page behind a password, with music and a wall of wishes.'},
+{id:'jica',t:'Jica’s Birthday',ty:'Birthday page',c:'birthday',u:'https://pretty-j.vercel.app/',g:'https://github.com/nickss-123/pretty-j',d:'A decorative page with a short letter, photos and wishes.'},
+{id:'rico',t:'Rico’s Birthday Wall',ty:'Birthday page',c:'birthday',u:'https://rico-andrew.vercel.app/',g:'',d:'A wishing wall with a bold headline and messages from friends.'},
+{id:'daily-bread',t:'Daily Bread',ty:'Daily message page',c:'personal',u:'https://vaishali-meds.vercel.app/',g:'',d:'One new verse each day while someone is away, with a reply box.'},
+{id:'john-bcc',t:'John BCC',ty:'Tribute page',c:'personal',u:'https://john-bcc.vercel.app',g:'https://github.com/nickss-123/John-bcc',d:'A tribute-style landing page with a full custom photo gallery.'},
+{id:'j-abesamis',t:'J. Abesamis',ty:'Personal landing page',c:'personal',u:'https://j-abesamis.vercel.app',g:'https://github.com/nickss-123/J-abesamis',d:'Simple navigation and a custom image section, shipped to production.'},
+{id:'clarisse',t:'Clarisse',ty:'Personal page, code only',c:'personal',u:'',g:'https://github.com/nickss-123/Clarisse',d:'A one-of-one personal page in the same hand-coded style.'}];
+const by=id=>W.find(w=>w.id===id);
+
+/* index */
+const idx=$('#idx');
+idx.innerHTML=W.map(w=>`<li data-c="${w.c}"><a class="row" href="${w.u||w.g}" target="_blank" rel="noopener" data-id="${w.id}"><span class="rt">${w.t}</span><span class="ry">${w.ty}</span><span class="rd">${w.d}</span></a></li>`).join('');
+const shown=()=>$$('#idx li:not([hidden]) .row').map(a=>by(a.dataset.id));
+$$('.filters button').forEach(b=>{const f=b.dataset.f;$('i',b).textContent=W.filter(w=>f==='all'||w.c===f).length;
+  b.onclick=()=>{$$('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));$$('#idx li').forEach(l=>l.hidden=!(f==='all'||l.dataset.c===f))}});
+
+/* scaled live frames */
+function mk(box,url){const f=document.createElement('iframe');f.title='Live preview';f.tabIndex=-1;f.setAttribute('aria-hidden','true');f.referrerPolicy='no-referrer';f.setAttribute('sandbox','allow-scripts allow-same-origin allow-forms');
+  box.prepend(f);const fit=()=>f.style.transform=`scale(${box.clientWidth/1280})`;new ResizeObserver(fit).observe(box);fit();if(url)f.src=url;return f}
+const io=new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){mk(e.target,by(e.target.dataset.id).u);o.unobserve(e.target)}}),{rootMargin:'300px 0px'});
+$$('.frame[data-id]').forEach(f=>io.observe(f));
+
+/* floating preview on index rows */
+const fl=$('#float'),fb=$('.frame',fl);let ff=null,ft;
+idx.addEventListener('mouseover',e=>{const a=e.target.closest('.row');if(!a||!matchMedia('(hover:hover)').matches)return;const w=by(a.dataset.id);
+  fl.classList.toggle('on',!!w.u);clearTimeout(ft);if(!w.u)return;ft=setTimeout(()=>{if(!ff)ff=mk(fb);if(ff.dataset.u!==w.u){ff.dataset.u=w.u;ff.src=w.u}},200)});
+idx.addEventListener('mouseleave',()=>{fl.classList.remove('on');clearTimeout(ft)});
+let tx=0,ty=0,cx=0,cy=0,raf;const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function tick(){cx+=(tx-cx)*(rm?1:.18);cy+=(ty-cy)*(rm?1:.18);fl.style.transform=`translate(${cx}px,${cy}px)`;if(Math.abs(tx-cx)+Math.abs(ty-cy)>.5)raf=requestAnimationFrame(tick);else raf=0}
+idx.addEventListener('mousemove',e=>{const h=225;tx=Math.min(e.clientX+28,innerWidth-380);ty=Math.max(12,Math.min(e.clientY-h/2,innerHeight-h-12));if(!raf)raf=requestAnimationFrame(tick)});
+
+/* viewer */
+const d=$('#v'),vf=$('#vf'),vs=$('#vs'),vd=$('#vd'),ve=$('#ve');let cur=null;
+function open(id){const w=by(id);if(!w)return;cur=id;$('#vt').textContent=w.t;$('#vy').textContent=w.ty;
+  const l=$('#vl'),c=$('#vc');l.hidden=!w.u;if(w.u)l.href=w.u;c.hidden=!w.g;if(w.g)c.href=w.g;
+  vd.hidden=!w.u;ve.hidden=!!w.u;vf.src=w.u||'about:blank';if(!d.open)d.showModal()}
+function step(n){let v=shown();if(!v.length)v=W;let i=v.findIndex(x=>x.id===cur);open(v[(i<0?(n>0?0:v.length-1):(i+n+v.length)%v.length)].id)}
+idx.addEventListener('click',e=>{const a=e.target.closest('.row');if(!a||e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();open(a.dataset.id)});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b)open(b.dataset.open)});
+$('#vp').onclick=()=>step(-1);$('#vn').onclick=()=>step(1);$('#vx').onclick=()=>d.close();
+d.addEventListener('close',()=>{vf.src='about:blank'});d.addEventListener('click',e=>{if(e.target===d)d.close()});
+d.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+$$('.seg button').forEach(b=>b.onclick=()=>{vs.dataset.m=b.dataset.m;$$('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+
+/* grid overlay */
+const ov=$('#ov'),gb=$('#gb');$('.grid',ov).innerHTML='<i></i>'.repeat(12);
+const tg=()=>{const on=ov.classList.toggle('on');gb.setAttribute('aria-pressed',on)};
+gb.onclick=tg;addEventListener('keydown',e=>{if((e.key==='g'||e.key==='G')&&!e.metaKey&&!e.ctrlKey&&!d.open&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName))tg()});
+
+/* nav spy */
+const nl=$$('.nav a');const sp=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)nl.forEach(a=>a.getAttribute('href')==='#'+e.target.id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}),{rootMargin:'-40% 0px -55% 0px'});
+['work','index','services','about','contact'].forEach(i=>sp.observe(document.getElementById(i)));
+
+/* copy email */
+const cp=$('#cp');cp.onclick=async()=>{const m='nabesamis0@gmail.com';try{await navigator.clipboard.writeText(m)}catch{const t=document.createElement('textarea');t.value=m;document.body.append(t);t.select();try{document.execCommand('copy')}catch{}t.remove()}
+  cp.textContent='Copied';$('#cps').textContent='Email address copied';setTimeout(()=>{cp.textContent='Copy email';$('#cps').textContent=''},1800)};
+})();
+</script>
 </body>
 </html>
