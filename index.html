@@ -3,287 +3,292 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Florence Nicole Abesamis: Front-end developer and designer</title>
-<meta name="description" content="Florence Nicole Abesamis is a front-end developer in Quezon City who hand-codes invitations, birthday pages and tributes.">
-<meta property="og:title" content="Florence Nicole Abesamis: Front-end developer and designer">
+<title>Florence Nicole Abesamis: Web designer and front-end developer</title>
+<meta name="description" content="Florence Nicole Abesamis designs and builds websites end to end: invitations, birthday pages and tributes, hand-coded and published live.">
+<meta name="theme-color" content="#0a0a0b">
+<meta property="og:title" content="Florence Nicole Abesamis: Web designer and front-end developer">
 <meta property="og:image" content="https://fn-abesamis-portfolio.vercel.app/images/florence.jpg">
 <link rel="canonical" href="https://fn-abesamis-portfolio.vercel.app/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230d0d0d'/%3E%3Ctext x='32' y='47' font-family='Arial' font-weight='900' font-size='44' text-anchor='middle' fill='%23fff'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a0a0b'/%3E%3Ctext x='32' y='46' font-family='Arial' font-weight='800' font-size='38' text-anchor='middle' fill='%238aa2ff'%3EF%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800;900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#fff;--ink:#0d0d0d;--mute:#5c5c5c;--hair:#d8d8d4;--sig:#d92b1a;--g:clamp(14px,2vw,28px);--m:clamp(16px,3.2vw,48px);--sans:'Archivo','Helvetica Neue',Helvetica,Arial,sans-serif;--serif:'Newsreader',Georgia,serif;color-scheme:light dark}
-@media(prefers-color-scheme:dark){:root{--paper:#0d0d0d;--ink:#f4f4f1;--mute:#a3a3a0;--hair:#2a2a28;--sig:#ff5a45}}
+:root{--bg:#0a0a0b;--card:#121215;--bd:#26262c;--tx:#f2f2f4;--mu:#9a9aa3;--acc:#8aa2ff;--r:22px;--gap:14px;--disp:'Bricolage Grotesque','Helvetica Neue',Arial,sans-serif;--body:'Geist',system-ui,-apple-system,'Segoe UI',sans-serif;color-scheme:dark}
 *,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.55 var(--body);-webkit-font-smoothing:antialiased}
 body:has(dialog[open]){overflow:hidden}
-h1,h2,h3,p,ul,dl,dd,figure{margin:0}ul{padding:0;list-style:none}a{color:inherit}img{display:block;max-width:100%}button{font:inherit;color:inherit}
+h1,h2,h3,p,ul,figure{margin:0}ul{padding:0;list-style:none}a{color:inherit}img{display:block;max-width:100%}button{font:inherit;color:inherit}
 [hidden]{display:none!important}
-:focus-visible{outline:2px solid var(--sig);outline-offset:3px}
-::selection{background:var(--ink);color:var(--paper)}
-.wrap{max-width:1600px;margin:0 auto;padding:0 var(--m)}
-.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g)}
-.col{grid-column:1/-1}
-@media(min-width:901px){.col{grid-column:var(--c,1/-1)}}
-.sec{padding-top:clamp(88px,12vw,200px)}
-.rule{border-top:2px solid var(--ink)}
-.ul{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:var(--hair);transition:color .15s,text-decoration-color .15s}
-.ul:hover{color:var(--sig);text-decoration-color:currentColor}
-.tb{background:none;border:0;padding:0;cursor:pointer}
-.btn{display:inline-block;background:var(--ink);color:var(--paper);padding:14px 26px;font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;transition:background .15s}
-.btn:hover{background:var(--sig);color:#fff}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-.skip{position:absolute;left:var(--m);top:-60px;background:var(--ink);color:var(--paper);padding:10px 16px;z-index:99}.skip:focus{top:8px}
-/* masthead */
-.mast{position:sticky;top:0;z-index:30;background:var(--paper);border-bottom:2px solid var(--ink)}
-.mast .grid{align-items:center;height:60px}
-.brand{font-weight:800;font-size:15px;letter-spacing:-.01em;text-decoration:none}
-.nav{display:flex;justify-content:flex-end;gap:clamp(14px,2.6vw,36px);font-size:14.5px;font-weight:500}
-.nav a{text-decoration:none;color:var(--mute);border-bottom:2px solid transparent;padding:4px 0}
-.nav a:hover{color:var(--ink)}.nav a[aria-current]{color:var(--ink);border-color:var(--sig)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+::selection{background:var(--acc);color:#0a0a0b}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+.sec{padding-top:clamp(72px,10vw,140px)}
+h2{font:700 clamp(32px,4.6vw,58px)/1.02 var(--disp);letter-spacing:-.035em;max-width:14em}
+.sub{color:var(--mu);margin-top:14px;max-width:34em}
+.sh{margin-bottom:clamp(28px,4vw,48px)}
+.mu{color:var(--mu)}
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--bd);background:transparent;cursor:pointer;transition:transform .2s,background .2s,border-color .2s,color .2s}
+.btn:hover{border-color:var(--acc);transform:translateY(-2px)}
+.btn.p{background:var(--acc);color:#0a0a0b;border-color:var(--acc)}.btn.p:hover{background:#fff;border-color:#fff}
+.btn.s{padding:9px 16px;font-size:14px}
+/* header */
+.hd{position:sticky;top:12px;z-index:30;margin:12px auto 0;max-width:1240px;padding:0 clamp(16px,4vw,32px)}
+.pill{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 8px 8px 20px;border:1px solid var(--bd);border-radius:999px;background:rgba(18,18,21,.78);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.brand{font:700 17px var(--disp);text-decoration:none;letter-spacing:-.02em}
+.nav{display:flex;gap:clamp(12px,2.4vw,28px);font-size:14.5px;color:var(--mu)}
+.nav a{text-decoration:none;transition:color .2s}.nav a:hover,.nav a[aria-current]{color:var(--tx)}
+@media(max-width:700px){.nav{display:none}}
 /* hero */
-.hero{padding-top:clamp(28px,5vw,72px)}
-h1{font:900 clamp(54px,12.4vw,224px)/.86 var(--sans);letter-spacing:-.055em}
-h1 span{display:block}
-.hero .grid.b{margin-top:clamp(40px,6vw,96px);align-items:end}
-.meta{font-size:14.5px;color:var(--mute)}.meta b{display:block;color:var(--ink);font-weight:700}
-.meta p+p{margin-top:14px}
-.lede{font:400 clamp(21px,2vw,30px)/1.35 var(--serif)}
-.acts{margin-top:28px;display:flex;gap:28px;align-items:center;flex-wrap:wrap}
-.portrait img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:var(--hair)}
-.portrait figcaption{margin-top:10px;font-size:13px;color:var(--mute)}
-@media(prefers-reduced-motion:no-preference){@keyframes up{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}h1 span{animation:up 1s cubic-bezier(.2,.7,.2,1) both}h1 span:nth-child(2){animation-delay:.1s}h1 span:nth-child(3){animation-delay:.2s}}
-/* section heads */
-.head{align-items:end;padding-top:14px;margin-bottom:clamp(40px,6vw,88px)}
-h2{font:800 clamp(40px,7vw,112px)/.92 var(--sans);letter-spacing:-.045em}
-.head p{font:400 19px/1.45 var(--serif);color:var(--mute)}
-/* feature spreads */
-.feat{padding-top:14px;margin-bottom:clamp(64px,9vw,140px)}
-.kick{font-size:14px;color:var(--mute);font-weight:500}
-h3{font:800 clamp(34px,4.2vw,68px)/.95 var(--sans);letter-spacing:-.04em;margin:10px 0 26px}
-.story p{font:400 19px/1.55 var(--serif)}.story p+p{margin-top:1em}
-.dl{margin-top:28px;font-size:14.5px}
-.dl div{display:grid;grid-template-columns:7em 1fr;gap:12px;padding:9px 0;border-top:1px solid var(--hair)}
-.dl dt{font-weight:700}.dl dd{color:var(--mute)}
-.frame{position:relative;aspect-ratio:16/10;overflow:hidden;border:1px solid var(--ink);background:var(--hair)}
-.frame iframe{position:absolute;left:0;top:0;width:1280px;height:800px;border:0;transform-origin:0 0;pointer-events:none;background:#fff}
-.hit{position:absolute;inset:0;border:0;background:none;cursor:zoom-in}
-.fcap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:10px;font-size:13.5px;color:var(--mute)}
-/* index */
-.filters{display:flex;gap:6px 26px;flex-wrap:wrap;margin-bottom:22px}
-.filters button{background:none;border:0;padding:4px 0;cursor:pointer;color:var(--mute);border-bottom:2px solid transparent;font-weight:500}
-.filters button[aria-pressed=true]{color:var(--ink);border-color:var(--sig)}.filters i{font-style:normal;font-size:12.5px;margin-left:5px}
-#idx{border-top:2px solid var(--ink)}#idx li{border-bottom:1px solid var(--hair)}
-.row{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--g);align-items:baseline;padding:20px 0;text-decoration:none;transition:opacity .2s,padding .25s,color .2s}
-.row .rt{grid-column:1/7;font:700 clamp(26px,3.4vw,52px)/1.02 var(--sans);letter-spacing:-.035em}
-.row .ry{grid-column:7/9;font-size:14.5px;font-weight:500}
-.row .rd{grid-column:9/13;font-size:14px;color:var(--mute)}
-#idx:hover .row:not(:hover){opacity:.35}
-@media(hover:hover){.row:hover{padding-left:14px;color:var(--sig)}}
-@media(max-width:900px){.row .rt,.row .ry,.row .rd{grid-column:1/-1}.row .ry{margin-top:6px}.row .rd{margin-top:4px}}
-#float{position:fixed;left:0;top:0;width:360px;z-index:40;pointer-events:none;opacity:0;transition:opacity .15s;box-shadow:0 0 0 6px var(--paper)}
-#float.on{opacity:1}
-@media(hover:none){#float{display:none}}
-.note{margin-top:32px;font:400 18px/1.5 var(--serif);color:var(--mute);max-width:36em}
-/* services / about / contact */
-.svc{border-top:2px solid var(--ink);padding-top:14px}
-.svc h3{font-size:clamp(28px,3vw,44px);margin:0 0 16px}
-.svc p{font:400 18px/1.5 var(--serif);color:var(--mute)}.svc .t{margin-top:16px;font:500 14px var(--sans);color:var(--ink)}
-.about .big{font:800 clamp(30px,4.4vw,72px)/1;letter-spacing:-.04em}
-.about .txt{font:400 20px/1.5 var(--serif);color:var(--mute);margin-bottom:28px}
-.mail{display:block;font:900 clamp(26px,7.4vw,128px)/.95 var(--sans);letter-spacing:-.05em;text-decoration:none;word-break:break-word;margin-top:clamp(28px,4vw,56px);transition:color .15s}
-.mail:hover{color:var(--sig)}
-.links{display:flex;gap:12px 32px;flex-wrap:wrap;margin-top:40px}
-footer{margin-top:clamp(88px,12vw,180px);border-top:2px solid var(--ink);padding:16px 0 36px;font-size:13.5px;color:var(--mute)}
-footer .grid{row-gap:6px}
-/* grid overlay */
-#ov{position:fixed;inset:0;pointer-events:none;z-index:80;display:none}#ov.on{display:block}
-#ov .grid{height:100%}#ov i{background:rgba(217,43,26,.09);border-inline:1px solid rgba(217,43,26,.25)}
-/* viewer */
-dialog{width:min(1280px,calc(100vw - 32px));height:min(900px,calc(100dvh - 32px));max-width:none;max-height:none;padding:0;margin:auto;border:2px solid var(--ink);background:var(--paper);color:var(--ink)}
-dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
-dialog::backdrop{background:rgba(0,0,0,.6)}
-.vb{display:flex;justify-content:space-between;align-items:center;gap:12px 20px;flex-wrap:wrap;padding:12px 18px;border-bottom:2px solid var(--ink)}
-.vb h3{font-size:28px;margin:0;display:inline}.vb .vt{margin-left:12px;color:var(--mute);font-size:14px}
-.vk{display:flex;gap:6px 20px;flex-wrap:wrap;align-items:center;font-size:14.5px}
-.vk button{background:none;border:0;padding:3px 0;cursor:pointer;color:var(--mute);border-bottom:2px solid transparent}
-.vk button:hover{color:var(--ink)}.vk button[aria-pressed=true]{color:var(--ink);border-color:var(--sig)}
-.vs{background:var(--hair);padding:14px;display:flex;justify-content:center;min-height:0}
-.vd{width:100%;height:100%;background:#fff;border:1px solid var(--ink);transition:width .3s}
+.hero{padding-top:clamp(48px,8vw,112px)}
+.hg{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.7fr);gap:var(--gap);align-items:end}
+h1{font:700 clamp(42px,7vw,100px)/.98 var(--disp);letter-spacing:-.045em}
+h1 em{font-style:normal;color:var(--acc);transition:color .3s}
+.lede{margin-top:24px;max-width:32em;font-size:clamp(17px,1.5vw,20px);color:var(--mu)}
+.acts{margin-top:30px;display:flex;gap:12px;flex-wrap:wrap}
+.try p{font-size:13.5px;color:var(--mu)}
+.sw{display:flex;gap:10px;margin:14px 0 18px}
+.sw button{width:30px;height:30px;border-radius:50%;border:2px solid transparent;cursor:pointer;background:var(--c);transition:transform .2s,border-color .2s}
+.sw button:hover{transform:scale(1.15)}.sw button[aria-pressed=true]{border-color:#fff}
+.tg{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:14.5px;cursor:pointer}
+.tg input{position:absolute;opacity:0}
+.tg i{width:44px;height:26px;border-radius:99px;background:var(--bd);position:relative;transition:background .25s;flex:none}
+.tg i::after{content:'';position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .25s cubic-bezier(.3,1.4,.5,1)}
+.tg input:checked+i{background:var(--acc)}.tg input:checked+i::after{transform:translateX(18px)}
+.tg input:focus-visible+i{outline:2px solid var(--acc);outline-offset:3px}
+/* cards */
+.card{position:relative;overflow:hidden;background:var(--card);border:1px solid var(--bd);border-radius:var(--r);padding:clamp(18px,2.4vw,28px);transition:border-color .3s}
+.card::before{content:'';position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(380px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--acc) 17%,transparent),transparent 65%)}
+body:not(.noglow) .card:hover::before{opacity:1}
+.card:hover{border-color:color-mix(in srgb,var(--acc) 45%,var(--bd))}
+.card>*{position:relative}
+.lab{font-size:13.5px;color:var(--mu);margin-bottom:10px;font-weight:500}
+.card h3{font:700 clamp(20px,2vw,26px)/1.1 var(--disp);letter-spacing:-.025em}
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--gap)}
+.b4{grid-column:span 4}.b2{grid-column:span 2}.b8{grid-column:span 8}.b6{grid-column:span 6}.b3{grid-column:span 3}.b12{grid-column:1/-1}.r2{grid-row:span 2}
+.port{padding:0;min-height:320px}.port img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}.port:hover img{transform:scale(1.04)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{font-size:13.5px;padding:6px 12px;border:1px solid var(--bd);border-radius:99px;color:var(--tx);transition:border-color .2s,color .2s}
+.chips span:hover{border-color:var(--acc);color:var(--acc)}
+.big{font:700 clamp(26px,2.6vw,36px)/1.05 var(--disp);letter-spacing:-.03em}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#4ade80;margin-right:10px;box-shadow:0 0 0 0 rgba(74,222,128,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+a.card{text-decoration:none;display:block}
+a.card .arr{display:inline-block;margin-top:14px;color:var(--acc);transition:transform .25s}a.card:hover .arr{transform:translate(4px,-4px)}
+@media(max-width:960px){.hg{grid-template-columns:1fr}.b4,.b8,.b6{grid-column:span 6}.b2{grid-column:span 3}.r2{grid-row:auto}.port{grid-column:span 12;min-height:360px}}
+@media(max-width:600px){.b4,.b2,.b3,.b6,.b8{grid-column:1/-1}}
+/* case studies */
+.cs{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,3vw,40px);margin-bottom:var(--gap);padding:clamp(18px,2.6vw,32px)}
+.media{position:relative;padding-bottom:36px}
+.fr{position:relative;overflow:hidden;background:#fff}
+.fr iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;pointer-events:none}
+.dsk{border:1px solid var(--bd);border-radius:14px;background:#1a1a1e}
+.dsk .bar{padding:8px 14px;font-size:12px;color:var(--mu);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dsk .fr{aspect-ratio:16/10}
+.ph{position:absolute;right:-4px;bottom:0;width:27%;aspect-ratio:9/19;border:5px solid #1a1a1e;outline:1px solid var(--bd);border-radius:26px;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.cs:hover .ph{transform:translateY(-10px) rotate(-2deg)}
+.hit{position:absolute;inset:0;border:0;background:none;cursor:zoom-in;z-index:2}
+.cs .tx{display:flex;flex-direction:column}
+.cs .k{font-size:13.5px;color:var(--acc);font-weight:500}
+.cs h3{font-size:clamp(28px,3.2vw,42px);margin:6px 0 20px}
+.cs .pt{padding:14px 0;border-top:1px solid var(--bd)}
+.cs .pt b{display:block;font-size:13.5px;margin-bottom:4px}
+.cs .pt p{font-size:15px;color:var(--mu)}
+.cs .acts{margin-top:auto;padding-top:22px}
+@media(max-width:900px){.cs{grid-template-columns:1fr}.ph{display:none}.media{padding-bottom:0}}
+.more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap);margin-top:var(--gap)}
+.more .card{cursor:pointer;padding:22px}.more p{font-size:14px;color:var(--mu);margin-top:6px}.more .ty{font-size:13px;color:var(--acc);margin-bottom:6px}
+@media(max-width:900px){.more{grid-template-columns:1fr 1fr}}@media(max-width:600px){.more{grid-template-columns:1fr}}
+.ml{margin:36px 0 14px;font:700 24px var(--disp);letter-spacing:-.02em}
+/* process */
+.proc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap)}
+.proc .n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;border:1px solid var(--acc);color:var(--acc);font-weight:600;font-size:14px;margin-bottom:18px;transition:background .25s,color .25s}
+.proc .card:hover .n{background:var(--acc);color:#0a0a0b}
+.proc p{margin-top:10px;color:var(--mu);font-size:15px}
+.pitch{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:24px;align-items:center}
+@media(max-width:900px){.proc,.pitch{grid-template-columns:1fr}}
+/* contact + footer */
+.cta{text-align:center;padding:clamp(40px,6vw,80px) 20px}
+.cta h2{margin:0 auto}.cta .acts{justify-content:center}
+.soc{display:flex;justify-content:center;gap:12px 28px;flex-wrap:wrap;margin-top:28px;font-size:15px;color:var(--mu)}
+.soc a{text-decoration:none;transition:color .2s}.soc a:hover{color:var(--acc)}
+footer{margin-top:60px;padding:24px 0 40px;border-top:1px solid var(--bd);font-size:13.5px;color:var(--mu)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+/* reveal */
+@media(prefers-reduced-motion:no-preference){.rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1),border-color .3s;transition-delay:var(--d,0s)}.rv.in{opacity:1;transform:none}}
+/* cursor ring */
+#ring{position:fixed;left:0;top:0;width:34px;height:34px;margin:-17px 0 0 -17px;border:1.5px solid var(--acc);border-radius:50%;pointer-events:none;z-index:100;opacity:0;transition:opacity .25s,width .2s,height .2s,margin .2s,background .2s}
+#ring.on{opacity:.8}#ring.big{width:60px;height:60px;margin:-30px 0 0 -30px;background:color-mix(in srgb,var(--acc) 14%,transparent)}
+/* dialogs */
+dialog{border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:0}
+dialog::backdrop{background:rgba(0,0,0,.65);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+#v{width:min(1280px,calc(100vw - 32px));height:min(900px,calc(100dvh - 32px));max-width:none;max-height:none;margin:auto;border-radius:var(--r)}
+#v[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.vb{display:flex;justify-content:space-between;align-items:center;gap:12px 20px;flex-wrap:wrap;padding:14px 20px;border-bottom:1px solid var(--bd)}
+.vb h3{font:700 24px var(--disp);display:inline;letter-spacing:-.02em}.vb .vt{margin-left:12px;color:var(--mu);font-size:14px}
+.vk{display:flex;gap:6px 18px;flex-wrap:wrap;align-items:center;font-size:14.5px}
+.vk button,.vk a{background:none;border:0;padding:3px 0;cursor:pointer;color:var(--mu);text-decoration:none;border-bottom:2px solid transparent}
+.vk button:hover,.vk a:hover{color:var(--tx)}.vk button[aria-pressed=true]{color:var(--tx);border-color:var(--acc)}
+.vs{background:#0d0d10;padding:14px;display:flex;justify-content:center;min-height:0}
+.vd{width:100%;height:100%;background:#fff;border-radius:10px;overflow:hidden;transition:width .3s}
 .vs[data-m=phone] .vd{width:min(390px,100%)}
 .vd iframe{width:100%;height:100%;border:0;display:block}
-.ve{margin:auto;color:var(--mute);text-align:center}
-.vn{padding:10px 18px;border-top:1px solid var(--hair);font-size:13px;color:var(--mute)}
-@media(max-width:640px){.vs{padding:0}.vd{border:0}.vn,.vk .seg{display:none}dialog{width:100vw;height:100dvh;border:0}}
+.ve{margin:auto;color:var(--mu)}.vn{padding:10px 20px;border-top:1px solid var(--bd);font-size:13px;color:var(--mu)}
+@media(max-width:640px){.vs{padding:0}.vd{border-radius:0}.vn,.seg{display:none}#v{width:100vw;height:100dvh;border:0;border-radius:0}}
+#dr{margin:0 0 0 auto;height:100dvh;max-height:none;width:min(440px,100vw);border-width:0 0 0 1px;border-radius:var(--r) 0 0 var(--r);padding:28px}
+#dr[open]{animation:slide .35s cubic-bezier(.2,.7,.2,1)}@keyframes slide{from{transform:translateX(40px);opacity:0}}
+#dr h2{font-size:34px}#dr .acts{flex-direction:column;align-items:stretch}#dr .btn{justify-content:center}
+#dr .x{float:right;background:none;border:0;cursor:pointer;color:var(--mu);font-size:14px}
 </style>
 </head>
 <body>
-<a class="skip" href="#work">Skip to work</a>
-<header class="mast"><div class="wrap grid">
-  <a class="brand col" style="--c:1/7" href="#top">Florence Nicole Abesamis</a>
-  <nav class="nav col" style="--c:7/13" aria-label="Main"><a href="#work">Work</a><a href="#index">Index</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<div id="ring" aria-hidden="true"></div>
+<header class="hd"><div class="pill">
+  <a class="brand" href="#top">Florence A.</a>
+  <nav class="nav" aria-label="Main"><a href="#about">About</a><a href="#work">Work</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
+  <button class="btn s p" data-drawer>Get in touch</button>
 </div></header>
 
 <main id="top">
-<section class="hero"><div class="wrap">
-  <h1><span>Web pages</span><span>made for</span><span>one person.</span></h1>
-  <div class="grid b">
-    <div class="col meta" style="--c:1/4"><p><b>Florence Nicole Abesamis</b>Front-end developer<br>Quezon City, Philippines</p><p><b>Status</b>Available for freelance projects</p></div>
-    <div class="col" style="--c:4/8"><p class="lede">I hand-code invitations, birthday pages and tributes from a blank file, then publish them live. Each one is written for a single person or a single day.</p>
-      <div class="acts"><a class="btn" href="#work">Read the case studies</a><a class="ul" href="#contact">Get in touch</a></div></div>
-    <figure class="col portrait" style="--c:8/13"><img src="images/florence.jpg" width="960" height="1280" alt="Florence smiling outdoors in front of green hills" fetchpriority="high"><figcaption>Florence, front-end developer and designer</figcaption></figure>
+<section class="hero"><div class="wrap hg">
+  <div>
+    <h1>I design and build websites, <em>end to end.</em></h1>
+    <p class="lede">Web designer and front-end developer in Quezon City. From the first conversation to a live site, one person handles both the layout and the code.</p>
+    <div class="acts"><a class="btn p" href="#work">View work</a><button class="btn" data-drawer>Get in touch</button></div>
   </div>
+  <div class="card try"><div class="lab">Try the interface</div><p>Pick an accent color. The whole site updates live.</p>
+    <div class="sw" id="sw"><button style="--c:#8aa2ff" aria-label="Periwinkle" aria-pressed="true"></button><button style="--c:#5eead4" aria-label="Mint" aria-pressed="false"></button><button style="--c:#fbbf6a" aria-label="Amber" aria-pressed="false"></button><button style="--c:#f58bb0" aria-label="Rose" aria-pressed="false"></button></div>
+    <label class="tg"><span>Cursor glow</span><input type="checkbox" id="glow" checked><i></i></label></div>
 </div></section>
+
+<section class="sec" id="about"><div class="wrap"><div class="bento">
+  <figure class="card port b4 r2 rv"><img src="images/florence.jpg" width="960" height="1280" alt="Florence smiling outdoors in front of green hills"></figure>
+  <div class="card b4 rv" style="--d:.05s"><div class="lab">Design</div><h3>Layout, type and story</h3><div class="chips"><span>PowerPoint decks</span><span>Visual hierarchy</span><span>Brand consistency</span><span>Content calendars</span><span>Captions and graphics</span></div></div>
+  <div class="card b4 rv" style="--d:.1s"><div class="lab">Development</div><h3>Hand-coded, live on the web</h3><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Supabase</span><span>Vercel</span><span>GitHub</span></div></div>
+  <div class="card b2 rv" style="--d:.15s"><div class="lab">Status</div><p class="big"><span class="dot"></span>Open for freelance</p></div>
+  <div class="card b2 rv" style="--d:.2s"><div class="lab">Based in</div><p class="big">Quezon City, PH</p><p class="mu" id="clock" style="margin-top:6px;font-size:14px"></p></div>
+  <a class="card b2 rv" style="--d:.25s" href="https://github.com/nickss-123" target="_blank" rel="noopener"><div class="lab">Code</div><p class="big">GitHub</p><span class="arr">&nearr;</span></a>
+  <div class="card b2 rv" style="--d:.3s"><div class="lab">Elsewhere</div><p style="font-size:15px"><a class="mu" href="https://www.facebook.com/florencenicoleabesamis07152006" target="_blank" rel="noopener">Facebook</a><br><a class="mu" href="https://www.instagram.com/florescencen" target="_blank" rel="noopener">Instagram</a></p></div>
+  <div class="card b12 rv"><div class="lab">About</div><p style="font-size:clamp(18px,1.8vw,22px);max-width:44em">I'm finishing a BS in Computer Science, with an ICT and Computer Systems Servicing background from senior high. Everything here was built outside coursework, for a church organization, for friends, or to learn by shipping something real. I've also run social content for a 50+ person community for over two years.</p></div>
+</div></div></section>
 
 <section class="sec" id="work"><div class="wrap">
-  <div class="grid head rule"><h2 class="col" style="--c:1/8">Case studies</h2><p class="col" style="--c:9/13">Three pages, told the way they were built: the brief, the pieces and what guests actually do on them.</p></div>
-
-  <article class="grid feat rule">
-    <div class="col story" style="--c:1/5"><p class="kick">Wedding invitation</p><h3>Alvin &amp; Joan</h3>
-      <p>A wedding invitation made to be opened, not scrolled past. It starts on a save-the-date with the couple's names and music, then moves through their photos, the bridal entourage, the schedule of the day and a map to the venue.</p>
-      <p>Guests answer on the page itself: whether they're coming, how many, and a note for the couple. Replies are saved to a Supabase database.</p>
-      <dl class="dl"><div><dt>Occasion</dt><dd>Wedding, December 28, 2026, Camarines Sur</dd></div><div><dt>Sections</dt><dd>Moments, entourage, schedule, map, RSVP</dd></div><div><dt>Built with</dt><dd>HTML, CSS, JavaScript, Supabase</dd></div></dl></div>
-    <div class="col" style="--c:5/13"><div class="frame" data-id="alvin-joan"><button class="hit" data-open="alvin-joan" aria-label="Open full-size preview of Alvin and Joan"></button></div>
-      <p class="fcap"><span>alvinmeetsjo1.vercel.app</span><span><button class="tb ul" data-open="alvin-joan">Open full size</button></span></p></div>
-  </article>
-
-  <article class="grid feat rule">
-    <div class="col story" style="--c:9/13"><p class="kick">Birthday invitation</p><h3>Tina @ 60</h3>
-      <p>A 60th birthday invitation that begins closed. Guests tap to open it and land on a countdown to August 2, 2026, then the venue with a map link, and a dress code with sample looks for ladies and gentlemen.</p>
-      <p>The program explains the evening's tradition of twelve roses, candles, treasures, shots and blue bills. A gallery closes the page, and a last note points guests who want a similar site back to this portfolio.</p>
-      <dl class="dl"><div><dt>Occasion</dt><dd>60th birthday</dd></div><div><dt>Sections</dt><dd>Cover, countdown, details, attire, gifts, program, gallery</dd></div><div><dt>Built with</dt><dd>HTML, CSS, JavaScript, background music</dd></div></dl></div>
-    <div class="col" style="--c:1/9"><div class="frame" data-id="tina"><button class="hit" data-open="tina" aria-label="Open full-size preview of Tina at 60"></button></div>
-      <p class="fcap"><span>tina-s-day.vercel.app</span><span><button class="tb ul" data-open="tina">Open full size</button></span></p></div>
-  </article>
-
-  <article class="grid feat rule">
-    <div class="col story" style="--c:1/5"><p class="kick">Birthday page</p><h3>Shally's Birthday</h3>
-      <p>A birthday gift that starts locked. A password gate with a hint opens onto a live countdown, a short note about the celebrant and a gallery of 50 photos where every photo reveals a secret message.</p>
-      <p>Wishes from friends and family follow, then a longer letter, with a song playing along.</p>
-      <dl class="dl"><div><dt>Occasion</dt><dd>Birthday, April 13</dd></div><div><dt>Features</dt><dd>Password gate, countdown, photo gallery with hidden messages, wishes, music</dd></div><div><dt>Built with</dt><dd>HTML, CSS, JavaScript</dd></div></dl></div>
-    <div class="col" style="--c:5/13"><div class="frame" data-id="shally"><button class="hit" data-open="shally" aria-label="Open full-size preview of Shally's Birthday"></button></div>
-      <p class="fcap"><span>vaishali-0413.vercel.app</span><span><button class="tb ul" data-open="shally">Open full size</button></span></p></div>
-  </article>
+  <div class="sh"><h2>Featured case studies</h2><p class="sub">Four pages, each for one person or one occasion. Hover for a closer look, or open one full size.</p></div>
+  <div id="cs"></div>
+  <h3 class="ml">More work</h3>
+  <div class="more" id="more"></div>
+  <p class="sub">Presentation decks and social content samples aren't hosted online. <a href="mailto:nabesamis0@gmail.com?subject=Sample%20request" style="color:var(--acc)">Ask for samples</a> and I'll send them directly.</p>
 </div></section>
 
-<section class="sec" id="index"><div class="wrap">
-  <div class="grid head rule"><h2 class="col" style="--c:1/8">All projects</h2><p class="col" style="--c:9/13">Ten pages in total. Point at a title to see it, select one to open it full size.</p></div>
-  <div class="filters" role="group" aria-label="Filter projects">
-    <button data-f="all" aria-pressed="true">All<i></i></button><button data-f="invitation" aria-pressed="false">Invitations<i></i></button><button data-f="birthday" aria-pressed="false">Birthday pages<i></i></button><button data-f="personal" aria-pressed="false">Personal pages<i></i></button>
-  </div>
-  <ul id="idx"></ul>
-  <p class="note">Presentation decks and social content samples aren't hosted online. <a class="ul" href="mailto:nabesamis0@gmail.com?subject=Sample%20request">Ask for samples</a> and I'll send them directly. More builds live on <a class="ul" href="https://github.com/nickss-123" target="_blank" rel="noopener">GitHub</a>.</p>
-</div></section>
-
-<section class="sec" id="services"><div class="wrap">
-  <div class="grid head rule"><h2 class="col" style="--c:1/8">What I do</h2></div>
-  <div class="grid" style="row-gap:40px">
-    <div class="col svc" style="--c:1/5"><h3>Custom web pages</h3><p>Single-page sites for birthdays, weddings, tributes and small businesses. Coded from a blank file, deployed live and ready to share.</p><p class="t">HTML, CSS, JavaScript, Vercel</p></div>
-    <div class="col svc" style="--c:5/9"><h3>Presentation design</h3><p>Decks for events, programs and services that need to hold a room: clear hierarchy, consistent type, slides that read at a glance.</p><p class="t">PowerPoint</p></div>
-    <div class="col svc" style="--c:9/13"><h3>Social and content</h3><p>Planning, captions and graphics for organizations that need a steady, on-brand presence, drawn from two years of running socials for a 50+ person community.</p><p class="t">Content calendars, captions, graphics</p></div>
+<section class="sec" id="process"><div class="wrap">
+  <div class="sh"><h2>How I work</h2><p class="sub">Three steps, one person, no handoffs.</p></div>
+  <div class="proc">
+    <div class="card rv"><span class="n">1</span><h3>Discovery and UX</h3><p>We talk through who the page is for, what they need to find and what should feel personal. You get an outline and a content list before anything is built.</p></div>
+    <div class="card rv" style="--d:.08s"><span class="n">2</span><h3>UI design and prototyping</h3><p>Layout, type, color and motion are decided and reviewed with you first, so the code starts from an agreed look.</p></div>
+    <div class="card rv" style="--d:.16s"><span class="n">3</span><h3>Full build and launch</h3><p>Hand-coded, tested on phone and laptop, and published live on Vercel with the link ready to share.</p></div>
+    <div class="card pitch rv"><h3 class="big">Why one person for both?</h3><p class="mu">When the designer is also the developer, nothing gets lost between a mockup and the finished page. There are fewer rounds of feedback, no translating notes between two people, and your page ships sooner.</p></div>
   </div>
 </div></section>
 
-<section class="sec about" id="about"><div class="wrap">
-  <div class="grid head rule"><h2 class="col" style="--c:1/8">About</h2></div>
-  <div class="grid">
-    <p class="col big" style="--c:1/8">Computer science student and self-taught builder.</p>
-    <div class="col" style="--c:9/13"><p class="txt">I'm finishing a BS in Computer Science, with an ICT and Computer Systems Servicing background from senior high. Every project here was built outside of coursework, for a church organization, for friends, or to learn by shipping something real.</p>
-      <dl class="dl"><div><dt>Front-end</dt><dd>HTML, CSS and JavaScript, built and deployed from scratch</dd></div><div><dt>Social media</dt><dd>2+ years running content strategy for a church organization</dd></div><div><dt>Presentations</dt><dd>Event and program decks built for clarity under time pressure</dd></div><div><dt>Leadership</dt><dd>Coordinated volunteers and community outreach</dd></div><div><dt>Learning</dt><dd>Copywriting: AIDA, PAS and client-facing writing</dd></div></dl></div>
-  </div>
-</div></section>
-
-<section class="sec" id="contact"><div class="wrap">
-  <div class="grid head rule"><h2 class="col" style="--c:1/8">Have a page, deck or feed in mind?</h2><p class="col" style="--c:9/13">I'm taking on new freelance projects. Tell me what you're building and who it's for.</p></div>
-  <a class="mail" href="mailto:nabesamis0@gmail.com">nabesamis0@gmail.com</a>
-  <div class="acts"><button class="btn" id="cp">Copy email</button><a class="ul" href="tel:+639453747612">Call or text</a><span class="sr" role="status" id="cps"></span></div>
-  <div class="links"><a class="ul" href="https://github.com/nickss-123" target="_blank" rel="noopener">GitHub</a><a class="ul" href="https://www.facebook.com/florencenicoleabesamis07152006" target="_blank" rel="noopener">Facebook</a><a class="ul" href="https://www.instagram.com/florescencen" target="_blank" rel="noopener">Instagram</a></div>
-</div></section>
+<section class="sec" id="contact"><div class="wrap"><div class="card cta rv">
+  <h2>Have a page in mind?</h2><p class="sub" style="margin-inline:auto">Tell me what you're building and who it's for.</p>
+  <div class="acts"><button class="btn p" id="cp">Copy email</button><a class="btn" href="mailto:nabesamis0@gmail.com">Write an email</a><a class="btn" href="tel:+639453747612">Call or text</a></div>
+  <p class="mu" style="margin-top:18px;font-size:14.5px">nabesamis0@gmail.com</p><span class="sr" role="status" id="cps" style="position:absolute;width:1px;height:1px;overflow:hidden"></span>
+  <div class="soc"><a href="https://github.com/nickss-123" target="_blank" rel="noopener">GitHub</a><a href="https://www.facebook.com/florencenicoleabesamis07152006" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/florescencen" target="_blank" rel="noopener">Instagram</a></div>
+</div></div></section>
 </main>
+<footer><div class="wrap"><span>&copy; 2026 Florence Nicole Abesamis</span><span>Quezon City, Philippines</span></div></footer>
 
-<footer><div class="wrap grid">
-  <span class="col" style="--c:1/5">&copy; 2026 Florence Nicole Abesamis</span>
-  <span class="col" style="--c:5/9">Set in Archivo and Newsreader</span>
-  <span class="col" style="--c:9/13"><button class="tb ul" id="gb" aria-pressed="false">Show grid (G)</button></span>
-</div></footer>
-
-<div id="ov" aria-hidden="true"><div class="wrap" style="height:100%"><div class="grid"></div></div></div>
-<div id="float" aria-hidden="true"><div class="frame"></div></div>
+<dialog id="dr" aria-labelledby="drt"><button class="x" id="drx">Close</button><h2 id="drt">Get in touch</h2><p class="sub" style="margin-bottom:24px">No forms. Copy my email, or reach me directly.</p>
+  <div class="acts"><button class="btn p" id="cp2">Copy email</button><a class="btn" href="mailto:nabesamis0@gmail.com">Write an email</a><a class="btn" href="tel:+639453747612">Call or text</a></div>
+  <div class="soc" style="justify-content:flex-start"><a href="https://github.com/nickss-123" target="_blank" rel="noopener">GitHub</a><a href="https://www.facebook.com/florencenicoleabesamis07152006" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/florescencen" target="_blank" rel="noopener">Instagram</a></div></dialog>
 
 <dialog id="v" aria-labelledby="vt">
   <div class="vb"><div><h3 id="vt"></h3><span class="vt" id="vy"></span></div>
     <div class="vk"><span class="seg"><button data-m="desktop" aria-pressed="true">Desktop</button> <button data-m="phone" aria-pressed="false">Phone</button></span>
-      <a class="ul" id="vl" href="#" target="_blank" rel="noopener">Visit live site</a><a class="ul" id="vc" href="#" target="_blank" rel="noopener">View code</a>
-      <button id="vp">Previous</button><button id="vn">Next</button><button id="vx">Close</button></div></div>
+      <a id="vl" href="#" target="_blank" rel="noopener">Live site</a><a id="vc" href="#" target="_blank" rel="noopener">Code</a><button id="vp">Previous</button><button id="vn">Next</button><button id="vx">Close</button></div></div>
   <div class="vs" id="vs" data-m="desktop"><div class="vd" id="vd"><iframe id="vf" title="Full-size project preview" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-forms allow-popups"></iframe></div><p class="ve" id="ve" hidden>No live site for this one. The code is on GitHub.</p></div>
-  <p class="vn">Left and right arrow keys switch projects. Some pages play music or ask for a password, like the live site.</p>
+  <p class="vn">Arrow keys switch projects. Some pages play music or ask for a password, like the live site.</p>
 </dialog>
 
 <script>
 (()=>{
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const W=[
-{id:'alvin-joan',t:'Alvin & Joan',ty:'Wedding invitation',c:'invitation',u:'https://alvinmeetsjo1.vercel.app',g:'',d:'Case study. Entourage, schedule, map and RSVP.'},
-{id:'tina',t:'Tina @ 60',ty:'Birthday invitation',c:'invitation',u:'https://tina-s-day.vercel.app',g:'',d:'Case study. Tap to open, countdown, dress code, program.'},
-{id:'shally',t:'Shally’s Birthday',ty:'Birthday page',c:'birthday',u:'https://vaishali-0413.vercel.app/',g:'',d:'Case study. Password gate, countdown, photos with secret messages.'},
-{id:'april-joy',t:'April Joy’s Birthday',ty:'Birthday page',c:'birthday',u:'https://ajf-xi.vercel.app',g:'https://github.com/nickss-123/ajf',d:'Private page behind a password, with music and a wall of wishes.'},
-{id:'jica',t:'Jica’s Birthday',ty:'Birthday page',c:'birthday',u:'https://pretty-j.vercel.app/',g:'https://github.com/nickss-123/pretty-j',d:'A decorative page with a short letter, photos and wishes.'},
-{id:'rico',t:'Rico’s Birthday Wall',ty:'Birthday page',c:'birthday',u:'https://rico-andrew.vercel.app/',g:'',d:'A wishing wall with a bold headline and messages from friends.'},
-{id:'daily-bread',t:'Daily Bread',ty:'Daily message page',c:'personal',u:'https://vaishali-meds.vercel.app/',g:'',d:'One new verse each day while someone is away, with a reply box.'},
-{id:'john-bcc',t:'John BCC',ty:'Tribute page',c:'personal',u:'https://john-bcc.vercel.app',g:'https://github.com/nickss-123/John-bcc',d:'A tribute-style landing page with a full custom photo gallery.'},
-{id:'j-abesamis',t:'J. Abesamis',ty:'Personal landing page',c:'personal',u:'https://j-abesamis.vercel.app',g:'https://github.com/nickss-123/J-abesamis',d:'Simple navigation and a custom image section, shipped to production.'},
-{id:'clarisse',t:'Clarisse',ty:'Personal page, code only',c:'personal',u:'',g:'https://github.com/nickss-123/Clarisse',d:'A one-of-one personal page in the same hand-coded style.'}];
+{id:'alvin-joan',t:'Alvin & Joan',ty:'Wedding invitation',u:'https://alvinmeetsjo1.vercel.app',g:'',d:''},
+{id:'tina',t:'Tina @ 60',ty:'Birthday invitation',u:'https://tina-s-day.vercel.app',g:'',d:''},
+{id:'shally',t:'Shally’s Birthday',ty:'Birthday page',u:'https://vaishali-0413.vercel.app/',g:'',d:''},
+{id:'april-joy',t:'April Joy’s Birthday',ty:'Birthday page',u:'https://ajf-xi.vercel.app',g:'https://github.com/nickss-123/ajf',d:''},
+{id:'jica',t:'Jica’s Birthday',ty:'Birthday page',u:'https://pretty-j.vercel.app/',g:'https://github.com/nickss-123/pretty-j',d:'A decorative page with a short letter, photos and wishes.'},
+{id:'rico',t:'Rico’s Birthday Wall',ty:'Birthday page',u:'https://rico-andrew.vercel.app/',g:'',d:'A wishing wall with a bold headline and messages from friends.'},
+{id:'daily-bread',t:'Daily Bread',ty:'Daily message page',u:'https://vaishali-meds.vercel.app/',g:'',d:'One new verse each day while someone is away, with a reply box.'},
+{id:'john-bcc',t:'John BCC',ty:'Tribute page',u:'https://john-bcc.vercel.app',g:'https://github.com/nickss-123/John-bcc',d:'A tribute-style landing page with a full custom photo gallery.'},
+{id:'j-abesamis',t:'J. Abesamis',ty:'Personal landing page',u:'https://j-abesamis.vercel.app',g:'https://github.com/nickss-123/J-abesamis',d:'Simple navigation and a custom image section, shipped to production.'},
+{id:'clarisse',t:'Clarisse',ty:'Personal page, code only',u:'',g:'https://github.com/nickss-123/Clarisse',d:'A one-of-one personal page in the same hand-coded style.'}];
 const by=id=>W.find(w=>w.id===id);
+const CS={
+'alvin-joan':['The brief: a wedding invitation that feels like opening an envelope, then answers every guest question. It opens on a save-the-date and follows the order of the day: moments, entourage, schedule, venue, RSVP.','Hand-coded HTML, CSS and JavaScript with a photo carousel, tabbed entourage lists and background music. RSVP replies are saved to a Supabase database.','HTML,CSS,JavaScript,Supabase'],
+'tina':['The brief: a 60th birthday invitation for guests of every age. A tap-to-open cover leads to the practical answers: when, where, what to wear and what the evening involves.','A live countdown to August 2, 2026, a Google Maps link, dress-code galleries for ladies and gentlemen, a gallery and background music, all in plain HTML, CSS and JavaScript.','HTML,CSS,JavaScript,Google Maps'],
+'shally':['The brief: a birthday surprise from friends and family. A password gate with a hint makes opening it part of the gift, and a gallery of 50 photos hides a message behind each one.','Password gate, live countdown, click-to-reveal photo messages, a wishes section and a background song, written in plain HTML, CSS and JavaScript.','HTML,CSS,JavaScript'],
+'april-joy':['The brief: a private birthday page for family and friends. A password keeps it to the people it was made for, and a wall of wishes puts everyone’s messages in one place.','Password gate, music toggle, anchor navigation and a wishes wall in HTML, CSS and JavaScript. The code is public on GitHub.','HTML,CSS,JavaScript,GitHub']};
+const host=u=>u.replace(/^https?:\/\//,'').replace(/\/$/,'');
 
-/* index */
-const idx=$('#idx');
-idx.innerHTML=W.map(w=>`<li data-c="${w.c}"><a class="row" href="${w.u||w.g}" target="_blank" rel="noopener" data-id="${w.id}"><span class="rt">${w.t}</span><span class="ry">${w.ty}</span><span class="rd">${w.d}</span></a></li>`).join('');
-const shown=()=>$$('#idx li:not([hidden]) .row').map(a=>by(a.dataset.id));
-$$('.filters button').forEach(b=>{const f=b.dataset.f;$('i',b).textContent=W.filter(w=>f==='all'||w.c===f).length;
-  b.onclick=()=>{$$('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));$$('#idx li').forEach(l=>l.hidden=!(f==='all'||l.dataset.c===f))}});
+/* render case studies + more */
+$('#cs').innerHTML=Object.keys(CS).map(id=>{const w=by(id),c=CS[id];return `<article class="card cs rv"><div class="media"><div class="dsk"><div class="bar">${host(w.u)}</div><div class="fr" data-id="${id}" data-w="1280"><button class="hit" data-open="${id}" aria-label="Open full-size preview of ${w.t}"></button></div></div><div class="fr ph" data-id="${id}" data-w="390"></div></div>
+<div class="tx"><span class="k">${w.ty}</span><h3>${w.t}</h3><div class="pt"><b>The design</b><p>${c[0]}</p></div><div class="pt"><b>The build</b><p>${c[1]}</p><div class="chips">${c[2].split(',').map(s=>`<span>${s}</span>`).join('')}</div></div>
+<div class="acts"><a class="btn p s" href="${w.u}" target="_blank" rel="noopener">Live site</a>${w.g?`<a class="btn s" href="${w.g}" target="_blank" rel="noopener">GitHub repo</a>`:''}<button class="btn s" data-open="${id}">Open preview</button></div></div></article>`}).join('');
+$('#more').innerHTML=W.filter(w=>!CS[w.id]).map(w=>`<a class="card rv" href="${w.u||w.g}" target="_blank" rel="noopener" data-open="${w.id}"><div class="ty">${w.ty}</div><h3>${w.t}</h3><p>${w.d}</p></a>`).join('');
 
-/* scaled live frames */
-function mk(box,url){const f=document.createElement('iframe');f.title='Live preview';f.tabIndex=-1;f.setAttribute('aria-hidden','true');f.referrerPolicy='no-referrer';f.setAttribute('sandbox','allow-scripts allow-same-origin allow-forms');
-  box.prepend(f);const fit=()=>f.style.transform=`scale(${box.clientWidth/1280})`;new ResizeObserver(fit).observe(box);fit();if(url)f.src=url;return f}
-const io=new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){mk(e.target,by(e.target.dataset.id).u);o.unobserve(e.target)}}),{rootMargin:'300px 0px'});
-$$('.frame[data-id]').forEach(f=>io.observe(f));
+/* scaled live frames, loaded when near the viewport */
+function mk(box){const w=+box.dataset.w,f=document.createElement('iframe');f.title='Live preview';f.tabIndex=-1;f.setAttribute('aria-hidden','true');f.referrerPolicy='no-referrer';f.setAttribute('sandbox','allow-scripts allow-same-origin allow-forms');
+  f.style.width=w+'px';box.prepend(f);const fit=()=>{const s=box.clientWidth/w;f.style.transform=`scale(${s})`;f.style.height=(box.clientHeight/s)+'px'};new ResizeObserver(fit).observe(box);fit();f.src=by(box.dataset.id).u}
+const io=new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){if(e.target.clientWidth)mk(e.target);o.unobserve(e.target)}}),{rootMargin:'300px 0px'});
+$$('.fr[data-id]').forEach(f=>io.observe(f));
 
-/* floating preview on index rows */
-const fl=$('#float'),fb=$('.frame',fl);let ff=null,ft;
-idx.addEventListener('mouseover',e=>{const a=e.target.closest('.row');if(!a||!matchMedia('(hover:hover)').matches)return;const w=by(a.dataset.id);
-  fl.classList.toggle('on',!!w.u);clearTimeout(ft);if(!w.u)return;ft=setTimeout(()=>{if(!ff)ff=mk(fb);if(ff.dataset.u!==w.u){ff.dataset.u=w.u;ff.src=w.u}},200)});
-idx.addEventListener('mouseleave',()=>{fl.classList.remove('on');clearTimeout(ft)});
-let tx=0,ty=0,cx=0,cy=0,raf;const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-function tick(){cx+=(tx-cx)*(rm?1:.18);cy+=(ty-cy)*(rm?1:.18);fl.style.transform=`translate(${cx}px,${cy}px)`;if(Math.abs(tx-cx)+Math.abs(ty-cy)>.5)raf=requestAnimationFrame(tick);else raf=0}
-idx.addEventListener('mousemove',e=>{const h=225;tx=Math.min(e.clientX+28,innerWidth-380);ty=Math.max(12,Math.min(e.clientY-h/2,innerHeight-h-12));if(!raf)raf=requestAnimationFrame(tick)});
+/* reveal */
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const r=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');r.unobserve(e.target)}}),{threshold:.12});$$('.rv').forEach(x=>r.observe(x))}
+else $$('.rv').forEach(x=>x.classList.add('in'));
+
+/* spotlight */
+document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.card');if(c){const b=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-b.left+'px');c.style.setProperty('--my',e.clientY-b.top+'px')}});
+
+/* accent + glow */
+$$('#sw button').forEach(b=>b.onclick=()=>{document.documentElement.style.setProperty('--acc',getComputedStyle(b).getPropertyValue('--c'));$$('#sw button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+$('#glow').onchange=e=>document.body.classList.toggle('noglow',!e.target.checked);
+
+/* cursor ring */
+if(matchMedia('(hover:hover) and (pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+  const ring=$('#ring');let x=0,y=0,rx=0,ry=0,run=false;
+  const loop=()=>{rx+=(x-rx)*.2;ry+=(y-ry)*.2;ring.style.transform=`translate(${rx}px,${ry}px)`;requestAnimationFrame(loop)};
+  addEventListener('pointermove',e=>{x=e.clientX;y=e.clientY;ring.classList.add('on');if(!run){run=true;rx=x;ry=y;loop()}ring.classList.toggle('big',!!e.target.closest('a,button,label,.hit'))});
+  document.addEventListener('mouseleave',()=>ring.classList.remove('on'))}
+
+/* clock */
+const clk=$('#clock'),tick=()=>clk.textContent=new Intl.DateTimeFormat('en-PH',{timeZone:'Asia/Manila',hour:'numeric',minute:'2-digit'}).format(new Date())+' local time';tick();setInterval(tick,30000);
+
+/* copy email + drawer */
+const dr=$('#dr');
+$$('[data-drawer]').forEach(b=>b.onclick=()=>dr.showModal());$('#drx').onclick=()=>dr.close();dr.addEventListener('click',e=>{if(e.target===dr)dr.close()});
+[$('#cp'),$('#cp2')].forEach(b=>b.onclick=async()=>{const m='nabesamis0@gmail.com';try{await navigator.clipboard.writeText(m)}catch{const t=document.createElement('textarea');t.value=m;document.body.append(t);t.select();try{document.execCommand('copy')}catch{}t.remove()}
+  b.textContent='Copied';$('#cps').textContent='Email address copied';setTimeout(()=>{b.textContent='Copy email';$('#cps').textContent=''},1800)});
 
 /* viewer */
 const d=$('#v'),vf=$('#vf'),vs=$('#vs'),vd=$('#vd'),ve=$('#ve');let cur=null;
 function open(id){const w=by(id);if(!w)return;cur=id;$('#vt').textContent=w.t;$('#vy').textContent=w.ty;
-  const l=$('#vl'),c=$('#vc');l.hidden=!w.u;if(w.u)l.href=w.u;c.hidden=!w.g;if(w.g)c.href=w.g;
-  vd.hidden=!w.u;ve.hidden=!!w.u;vf.src=w.u||'about:blank';if(!d.open)d.showModal()}
-function step(n){let v=shown();if(!v.length)v=W;let i=v.findIndex(x=>x.id===cur);open(v[(i<0?(n>0?0:v.length-1):(i+n+v.length)%v.length)].id)}
-idx.addEventListener('click',e=>{const a=e.target.closest('.row');if(!a||e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();open(a.dataset.id)});
-document.addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b)open(b.dataset.open)});
+  const l=$('#vl'),c=$('#vc');l.hidden=!w.u;if(w.u)l.href=w.u;c.hidden=!w.g;if(w.g)c.href=w.g;vd.hidden=!w.u;ve.hidden=!!w.u;vf.src=w.u||'about:blank';if(!d.open)d.showModal()}
+const step=n=>{const i=W.findIndex(x=>x.id===cur);open(W[(i+n+W.length)%W.length].id)};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(!b||e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();open(b.dataset.open)});
 $('#vp').onclick=()=>step(-1);$('#vn').onclick=()=>step(1);$('#vx').onclick=()=>d.close();
 d.addEventListener('close',()=>{vf.src='about:blank'});d.addEventListener('click',e=>{if(e.target===d)d.close()});
 d.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
 $$('.seg button').forEach(b=>b.onclick=()=>{vs.dataset.m=b.dataset.m;$$('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
 
-/* grid overlay */
-const ov=$('#ov'),gb=$('#gb');$('.grid',ov).innerHTML='<i></i>'.repeat(12);
-const tg=()=>{const on=ov.classList.toggle('on');gb.setAttribute('aria-pressed',on)};
-gb.onclick=tg;addEventListener('keydown',e=>{if((e.key==='g'||e.key==='G')&&!e.metaKey&&!e.ctrlKey&&!d.open&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName))tg()});
-
 /* nav spy */
 const nl=$$('.nav a');const sp=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)nl.forEach(a=>a.getAttribute('href')==='#'+e.target.id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}),{rootMargin:'-40% 0px -55% 0px'});
-['work','index','services','about','contact'].forEach(i=>sp.observe(document.getElementById(i)));
-
-/* copy email */
-const cp=$('#cp');cp.onclick=async()=>{const m='nabesamis0@gmail.com';try{await navigator.clipboard.writeText(m)}catch{const t=document.createElement('textarea');t.value=m;document.body.append(t);t.select();try{document.execCommand('copy')}catch{}t.remove()}
-  cp.textContent='Copied';$('#cps').textContent='Email address copied';setTimeout(()=>{cp.textContent='Copy email';$('#cps').textContent=''},1800)};
+['about','work','process','contact'].forEach(i=>sp.observe(document.getElementById(i)));
 })();
 </script>
 </body>
